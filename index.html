@@ -99,42 +99,75 @@
     letter-spacing: 0.1em;
   }
 
-  /* ---------- FRAGMENTS ---------- */
-  .fragment {
-    page-break-inside: avoid;
-    margin-bottom: 1.8em;
-  }
-  .fragment h3 {
+  /* ---------- DATELINES ---------- */
+  .dateline {
     font-size: 10pt;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.16em;
     text-transform: uppercase;
     font-weight: bold;
-    margin: 0 0 0.25em 0;
-    color: #000;
+    margin: 2.4em 0 0.3em 0;
+    padding-bottom: 0.3em;
+    border-bottom: 1px solid #bbb;
+    page-break-after: avoid;
   }
-  .fragment .meta {
-    font-size: 9.5pt;
+  .source {
+    font-size: 9pt;
     font-style: italic;
     color: #444;
-    margin: 0 0 0.9em 0;
-    line-height: 1.4;
+    margin: 0.4em 0 0.9em 0;
+    page-break-after: avoid;
   }
 
   /* ---------- PROSE ---------- */
   p { margin: 0 0 0.85em 0; }
-  .journal p { text-align: left; }
-  .journal p.sig { margin-top: 1.1em; font-style: italic; }
 
-  .transcript p { margin-bottom: 0.8em; }
+  blockquote.extract {
+    margin: 0 0 1.1em 1.2em;
+    padding-left: 0.9em;
+    border-left: 2px solid #ccc;
+    font-size: 10.5pt;
+  }
+  blockquote.extract p { margin-bottom: 0.7em; }
+  blockquote.extract p:last-child { margin-bottom: 0; }
+  blockquote.extract p.sig { font-style: italic; margin-top: 0.9em; }
+
+  .transcript p { margin-bottom: 0.75em; }
   .transcript .spk { font-weight: bold; font-size: 10pt; letter-spacing: 0.04em; }
   .transcript .stage { font-style: italic; color: #333; }
+
+  /* ---------- PHOTOGRAPH BOXES ---------- */
+  .photo {
+    background: #f7f7f7;
+    border: 1px solid #ddd;
+    padding: 0.95em 1.15em;
+    margin: 1.3em 0;
+    font-size: 10pt;
+    line-height: 1.5;
+    page-break-inside: avoid;
+  }
+  .photo h4 {
+    font-size: 9pt;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 0.35em 0;
+    color: #000;
+  }
+  .photo .meta {
+    font-size: 8.5pt;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 0.7em;
+    line-height: 1.4;
+  }
+  .photo p { margin-bottom: 0.65em; }
+  .photo p:last-child { margin-bottom: 0; }
 
   /* ---------- COMPILER BOXES ---------- */
   .compiler {
     background: #f2f2f2;
     border-left: 3px solid #888;
     padding: 0.9em 1.1em;
-    margin: 1.2em 0 1.8em 0;
+    margin: 1.3em 0 1.8em 0;
     font-size: 10pt;
     line-height: 1.5;
     page-break-inside: avoid;
@@ -149,10 +182,7 @@
   .compiler p:last-child { margin-bottom: 0; }
 
   /* ---------- LISTS ---------- */
-  ol.rules {
-    margin: 0 0 1em 1.4em;
-    padding: 0;
-  }
+  ol.rules { margin: 0 0 1em 1.4em; padding: 0; }
   ol.rules li { margin-bottom: 0.55em; }
 
   /* ---------- END MATTER ---------- */
@@ -202,13 +232,13 @@
 
 <h2 class="section">Compiler's Note — Method and Sources</h2>
 
-<p>This volume reconstructs the first eleven days of the outbreak in north-east Cornwall. It is not a dramatisation. It contains no invented dialogue, no reordered timestamps, and no reconstructed scenes. Every line of speech reproduced here was recorded by a survivor on a device that was later recovered.</p>
+<p>This volume reconstructs the first eleven days of the outbreak in north-east Cornwall. It is not a dramatisation. Every line of speech reproduced here was recorded by a survivor on a device that was later recovered.</p>
 
-<p>The sources are as follows. The <strong>family laptop</strong> (HP Pavilion, recovered from the kitchen table at the Smith residence, screen locked, battery at 11%) contained fourteen journal files. The <strong>two iPhones</strong> (Luke Smith, Siobhan Smith) were recovered from the plant room, both on charge, one still playing a paused voice note. The <strong>Openreach electric van</strong> (registration LV71 KXR) was recovered from the Morrisons car park, Stucley Road, Bude, on 27 March, with the body of an unidentified adult male inside. The <strong>broken iPhone</strong> attributed to Amanda Trevelyan was recovered from the A3073 verge near Binhamy Road on 19 March. The <strong>Starlink terminal</strong> was still powered and pointed at the sky when the recovery team arrived. It had logged outbound packets until the evening of 23 March.</p>
+<p>The <strong>family laptop</strong> — an HP Pavilion, recovered from the kitchen table at the Smith residence, screen locked, battery at 11% — contained sixteen journal files and a folder of downloaded reference material. The <strong>two iPhones</strong> belonging to Luke and Siobhan Smith were recovered from the plant room, both on charge, one still playing a paused voice note. A <strong>third iPhone</strong>, broken across the glass, attributed to Fiona Trewin of cottage 14, was recovered from the A3073 verge near Binhamy Road on 19 March. The <strong>Openreach electric van</strong>, registration LV71 KXR, was recovered from the Morrisons car park on 27 March with the body of an unidentified adult male inside. The <strong>Starlink terminal</strong> was still powered and pointed at the sky when the recovery team arrived; it had logged outbound packets until the evening of 23 March.</p>
 
-<p>Several additional files were harvested from phones found in Bude town centre, the Morrisons car park, and the Budehaven area. These are attributed where identification was possible and marked <em>unattributed</em> where it was not.</p>
+<p>The iPhones between them held four thousand one hundred and twelve photographs. Most are ordinary: garden photographs, holiday photographs, a trampoline, a dog, a child's school project. A small number are reproduced here, described rather than shown, because the surviving files remain in evidence. We have described them as fully as we can — what is in the frame, what is not, and what we noticed afterwards.</p>
 
-<p>We have made no attempt to resolve the contradictions between the accounts. Where survivors disagree about what they saw, we have let the disagreement stand.</p>
+<p>We have made no attempt to resolve the contradictions between accounts. Where survivors disagree about what they saw, we have let the disagreement stand.</p>
 
 <p><em>We do not know how this ends.</em></p>
 
@@ -227,14 +257,12 @@ Mason Smith, 11. Their son.<br>
 Ivy Smith, 8. Their daughter.</p>
 
 <p><strong>The wider farm</strong><br>
-Ray and Pauline Smith, 70s. Luke's parents, resident in the lodge at the farm entrance.<br>
-Hannah, Luke's sister; Josh, her husband; Teddy, 7; Bri, 5. Resident in the old farmhouse.</p>
+John and Marilyn Smith, 70s. Luke's parents, resident in the lodge at the farm entrance.<br>
+Amanda Allen, Luke's sister; Josh Allen, her husband; Teddy, 7; Bri, 5. Resident in the old farmhouse.<br>
+Fiona Trewin, 58. Next door, at cottage 14. Not a relative. A neighbour.</p>
 
 <p><strong>Stratton</strong><br>
-Jamie Penrose, 44. Openreach colleague and friend of Luke. Lives on the western edge of Stratton with his wife Kat and daughter Ellie, 9.</p>
-
-<p><strong>Howard Farm Cottages</strong><br>
-Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A neighbour.</p>
+Jamie Sier, 44. Openreach colleague and friend of Luke. Lives on the western edge of Stratton with his wife Alice and their son Toby, 9.</p>
 
 <div class="pagebreak"></div>
 
@@ -252,7 +280,7 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
 
 <p>Howard Farm was a working farm until the 1990s, when the buildings were converted: the old farmhouse to a family home, the barns and outbuildings to a cluster of cottages, some lived in, some let to holidaymakers. The lane to it is narrow, hedged on both sides, and comes to a dead end at the farmyard. There is one vehicle access. On foot there are field paths: east down towards the Neet valley, north up onto the high ground behind Stratton.</p>
 
-<p>The Smiths' house is a single-storey self-build at the eastern edge of the cluster, set back from the lane. Luke Smith built it over four years, with his own hands and a great deal of help from his father and from Jamie Penrose. Fifty photovoltaic panels cover the south-facing roof and the detached garage array. Large lithium battery storage sits in a plant room off the utility. A Starlink dish is mounted on the gable end. At the back is a large garden — raised beds, a polytunnel, a water butt system fed from the roof, and, in the middle of the lawn, a trampoline.</p>
+<p>The Smiths' house is a single-storey self-build at the eastern edge of the cluster, set back from the lane. Luke Smith built it over four years, with his own hands and a great deal of help from his father and from Jamie Sier. Fifty photovoltaic panels cover the south-facing roof and the detached garage array. Large lithium battery storage sits in a plant room off the utility. A Starlink dish is mounted on the gable end. At the back is a large garden — raised beds, a polytunnel, a water butt system fed from the roof, and, in the middle of the lawn, a trampoline.</p>
 
 <p>When the recovery team arrived, the trampoline was the only thing in the garden still exactly where it should have been.</p>
 
@@ -267,13 +295,15 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
 </div>
 
 <!-- ============================================================ -->
-<!-- FRAGMENT 1                                                    -->
+<!-- SCENE 1                                                       -->
 <!-- ============================================================ -->
 
-<div class="fragment journal">
-  <h3>Fragment 1 — Luke Smith</h3>
-  <p class="meta">Family laptop journal. Saturday 14 March, 06:12.</p>
+<h2 class="dateline">Saturday 14 March — 06:12</h2>
+<p class="source">Family laptop journal · Luke Smith · Howard Farm Cottages</p>
 
+<p>The recovery team opened the laptop on the kitchen table on 28 March. The screen was locked. The battery was at 11%. The first file in the documents folder was called <em>record.txt</em>, created at 06:12 on Saturday 14 March, and it began without preamble.</p>
+
+<blockquote class="extract">
   <p>I've been awake since half three. Siobhan's still asleep. Mason's in his room — not asleep, I can hear him moving about. Ivy's on the sofa with the dog. I'm writing this on the laptop because I want a record that isn't a phone, in case the phones go down.</p>
 
   <p>I'm not going to pretend I didn't see this coming. I've read the books. I've watched the films. I know how this sounds. But the difference between me and the people who laugh at preppers is that I work for Openreach. I've been in enough rural properties, enough farms, enough dead zones, to understand how thin the thread is. One exchange goes down. One mast fails. One supply chain hiccups. You don't need the end of the world. You just need a bad fortnight.</p>
@@ -291,71 +321,62 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
   <p>The sky's clear. The panels are already pulling. If the internet goes, that's when I'll know it's real.</p>
 
   <p class="sig">L.</p>
+</blockquote>
+
+<p>Twenty-two minutes after he wrote that, Luke Smith took a photograph. It is the earliest image recovered from the morning of 14 March.</p>
+
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone 13 · Luke Smith · 14 March, 05:58 · IMG_4471.HEIC · 4,032 × 3,024 · no flash · slight motion blur</p>
+
+  <p>Taken from the kitchen doorway, looking out across the drive. The frame is almost dark. The Openreach van is centre-left, white, nose-out towards the lane, the ladder strapped to the roof rack. On the rear panel of the van a small green LED is glowing — the inverter, already live, already drawing. The drive surface is wet. There are no lights anywhere on the lane, and no lights in the windows of the farmhouse to the right. At the top right of the frame, just visible against the paling sky, is the pale oval of the Starlink dish on the gable end.</p>
+
+  <p>The gate to the vegetable garden is at the left edge of the image, closed. There is a single pair of boot prints in the gravel between the kitchen door and the van door. Nobody else is in the frame.</p>
+
+  <p>The recovery team noted one detail. In the photograph the van is already turned around. It is not parked as a man parks at home. It is parked as a man parks when he expects to leave in a hurry.</p>
 </div>
 
+<p>He left at 06:20. Siobhan heard the door, then the whine of the inverter, then the tyres on the lane. She lay still for a minute, she wrote later, and then she got up and made the children breakfast and pretended the world was normal.</p>
+
 <!-- ============================================================ -->
-<!-- FRAGMENT 2                                                    -->
+<!-- SCENE 2                                                       -->
 <!-- ============================================================ -->
 
-<div class="fragment journal">
-  <h3>Fragment 2 — Siobhan Smith</h3>
-  <p class="meta">Family laptop journal. Saturday 14 March, 07:40.</p>
+<h2 class="dateline">Saturday 14 March — 07:19</h2>
+<p class="source">iPhone photograph · Luke Smith · Morrisons car park, Stucley Road, Bude</p>
 
-  <p>Luke has gone. He left at twenty past six. He didn't wake me. I heard the van door, the whine of the inverter, the tyres on the lane. I lay there for a minute, then I got up and made the kids breakfast and pretended the world was normal.</p>
+<p>The van covered the mile and a half from Howard Lane to Stucley Road in under eight minutes. There was nothing on the road to slow it down. Luke parked at the back of the car park, near the trolley bay, and took a photograph before he got out.</p>
 
-  <p>I want to write down what I actually think, not what I say out loud. I think the house is the best place for us. I think the garden and the batteries and the water filter are not paranoia, they're just good sense, and Luke built all of it with his own hands. I think the worst thing we could do is run. The roads will be the killing grounds. Everyone who leaves will be in a queue somewhere, and queues are where it happens.</p>
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone 13 · Luke Smith · 14 March, 07:19 · IMG_4473.HEIC · taken through the windscreen</p>
 
-  <p>But I also think Luke shouldn't have gone into Bude alone. He's not a soldier. He's a telecoms engineer with a good toolkit and a better library. He knows the town. He knows the back lanes. He knows Jamie, and Jamie knows everyone. That's worth something.</p>
+  <p>The Morrisons car park, seen from the driver's seat. The dashboard fills the bottom of the frame; the clock on the display reads 07:19. Beyond the windscreen: a wet forecourt under a grey sky, roughly forty cars scattered across the bays, most of them parked badly. A blue Corsa at the far left has its driver's door open. A shopping trolley lies on its side near the entrance, one wheel still turning in the photograph — the only sign of movement in the entire image.</p>
 
-  <p>Mason asked me this morning if the sick people were going to come up the lane. I said no. He looked at me the way he does — like he's reading the small print of a contract I haven't shown him. Ivy wanted to know if we could still have the trampoline. I said yes. The trampoline is not negotiable.</p>
+  <p>The storefront is lit. The automatic doors are open. In the middle distance, perhaps thirty metres from the camera, a single figure in a Morrisons uniform stands near the entrance, facing away from the car park, quite still. The figure's feet are together. Its head is tilted very slightly to one side.</p>
 
-  <p>I'm going to check the fence. Then the water. Then I'm going to sit by the Starlink terminal and wait for a message, and while I'm waiting I'm going to make a list of my own. Not Luke's list. Mine.</p>
-
-  <p class="sig">S.</p>
+  <p>The rest of the car park is empty of people. There are no staff on the door. There is no one pushing a trolley. In the four seconds between this photograph and the video that followed, nothing about the figure changed.</p>
 </div>
 
-<div class="pagebreak"></div>
+<p>Jamie Sier was already there. His car was parked two bays over, and his iPhone was already recording when Luke crossed the tarmac towards him.</p>
 
-<!-- ============================================================ -->
-<!-- FRAGMENT 3                                                    -->
-<!-- ============================================================ -->
+<h2 class="dateline">Saturday 14 March — 07:22</h2>
+<p class="source">iPhone video · Jamie Sier · Morrisons car park · 3m 08s · transcribed excerpts</p>
 
-<div class="fragment transcript">
-  <h3>Fragment 3 — Luke Smith</h3>
-  <p class="meta">iPhone voice note. Saturday 14 March, 06:58. Duration 1m 42s. Transcribed.</p>
-
-  <p>“Right. In the van. Heading down Howard Lane. No traffic on the lane. That's — that's not normal for a Saturday. Usually there's someone walking a dog. Nothing.</p>
-
-  <p>“I'm taking the back route. Down the lane, left at the bottom, through the industrial estate, then along the A3073. I don't want to go through the town centre. If it's bad, it'll be bad in the town. Morrisons is on the edge. I can get in and out from Stucley Road.</p>
-
-  <p>“The sky's clear, the panels are pulling, the Starlink's up. I keep checking the signal bars on my phone out of habit, like it means something. It doesn't mean anything.</p>
-
-  <p>“Approaching the industrial estate now. There's a car parked across the road. No one in it. I'm going around it. Not stopping.”</p>
-
-  <p class="meta">End of recording.</p>
-</div>
-
-<!-- ============================================================ -->
-<!-- FRAGMENT 4                                                    -->
-<!-- ============================================================ -->
-
-<div class="fragment transcript">
-  <h3>Fragment 4 — Jamie Penrose</h3>
-  <p class="meta">iPhone video. Saturday 14 March, 07:22. Location: Morrisons car park, Stucley Road, Bude. Duration 3m 08s. Transcribed excerpts.</p>
-
-  <p class="stage">The video begins in landscape, held at chest height. Jamie Penrose is in frame: a man in his forties in a dark fleece. Behind him, the Morrisons car park. A white Openreach electric van is parked at an angle across two bays. The car park is not full. It is not empty. There are cars with doors open. A shopping trolley on its side near the entrance. No people visible in the first few seconds.</p>
+<div class="transcript">
+  <p class="stage">The video begins in landscape, held at chest height. Jamie Sier is in frame: a man in his forties in a dark fleece. Behind him, the car park and the lit storefront.</p>
 
   <p><span class="spk">JAMIE:</span> “Luke. Luke, mate. I'm here. Back of the car park, near the trolley bay. I can see the store. The doors are open. The lights are on. There's nobody on the door. That's not right. There's always somebody on the door.”</p>
 
-  <p class="stage">He pans right. A figure in a Morrisons uniform stands near the entrance, facing away from the camera. The figure is very still.</p>
+  <p class="stage">He pans right. The uniformed figure is still there, still facing away.</p>
 
   <p><span class="spk">JAMIE:</span> “There's someone. But they're not moving. They're just standing. Luke, where are you?”</p>
 
-  <p class="stage">The camera lowers. The sound of an engine. The white van moves across the frame.</p>
+  <p class="stage">The camera lowers. An engine. The white van moves across the frame.</p>
 
   <p><span class="spk">LUKE, off-camera from the van window:</span> “Don't get out. Don't get out yet. Look at the figure.”</p>
 
-  <p class="stage">The camera pans back. The figure has turned. Its face is not visible at this distance, but its posture is wrong. Its head is tilted. Its arms are not hanging naturally. It is moving towards the camera, slowly, with a gait that is neither a walk nor a run.</p>
+  <p class="stage">The camera pans back. The figure has turned. Its head is tilted. Its arms are not hanging naturally. It is moving towards the camera, slowly, with a gait that is neither a walk nor a run.</p>
 
   <p><span class="spk">JAMIE:</span> “What the fuck is that. What is that.”</p>
 
@@ -364,30 +385,26 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
   <p class="stage">The video ends mid-step. The last frame shows the figure's face, close enough now to see that the eyes are open, the mouth is open, and nothing about the expression is human.</p>
 </div>
 
-<!-- ============================================================ -->
-<!-- COMPILER'S NOTE — FIRST HOUR                                  -->
-<!-- ============================================================ -->
-
 <div class="compiler">
   <h3>Compiler's Note — The First Hour</h3>
 
   <p>The first recorded contact in the Bude area was not a bite. It was a failure of ordinary behaviour.</p>
 
-  <p>People stopped doing the things people do. They stood. They turned. They moved towards sound. The Morrisons car park recording is the earliest moving image we have of what the survivors came to call the quiet ones. The figure in the uniform was later identified from staff rotas as a night-shift replenishment worker, thirty-four years old, no known medical conditions, on shift when the store opened. By the time Jamie Penrose's video was filmed, the store had been open for forty minutes and nobody had come out of it.</p>
+  <p>People stopped doing the things people do. They stood. They turned. They moved towards sound. The car park recording is the earliest moving image we have of what the survivors came to call the quiet ones. The figure in the uniform was later identified from staff rotas as a night-shift replenishment worker, thirty-four years old, no known medical conditions, on shift when the store opened. By the time Jamie Sier's video was filmed, the store had been open for forty minutes and nobody had come out of it.</p>
 
-  <p>We have four separate recordings from the Morrisons site on 14 March. We have compared them. They agree on the following: the quiet ones do not run, they do not speak, they do not stop when shouted at, and they move towards noise. The store alarm went off at some point between 07:20 and 07:30. Nobody has established who pulled it. The most likely explanation is that nobody pulled it at all — the store alarm was triggered by a shutter, or a trolley, or a falling shelf. It did not matter. From 07:30 onwards, the car park was a magnet.</p>
+  <p>We have four separate recordings from the Morrisons site on 14 March. They agree on the following: the quiet ones do not run, they do not speak, they do not stop when shouted at, and they move towards noise. The store alarm went off at some point between 07:20 and 07:30. Nobody has established who pulled it. The most likely explanation is that nobody pulled it at all. From 07:30 onwards, the car park was a magnet.</p>
 </div>
 
-<div class="pagebreak"></div>
-
 <!-- ============================================================ -->
-<!-- FRAGMENT 5                                                    -->
+<!-- SCENE 3                                                       -->
 <!-- ============================================================ -->
 
-<div class="fragment transcript">
-  <h3>Fragment 5 — Luke Smith</h3>
-  <p class="meta">iPhone video. Saturday 14 March, 07:31. Interior, Morrisons, Bude. Duration 4m 17s. Transcribed excerpts.</p>
+<h2 class="dateline">Saturday 14 March — 07:31</h2>
+<p class="source">iPhone video · Luke Smith · interior, Morrisons, Bude · 4m 17s · transcribed excerpts</p>
 
+<p>They went in through the front doors. The store was lit, the fridges were humming, and the tannoy was still playing a recorded message about the bakery.</p>
+
+<div class="transcript">
   <p class="stage">The video is dark at first. The phone torch is on. Shelves. Aisle four. Tinned vegetables. Luke is breathing hard. Jamie is behind him, holding a trolley.</p>
 
   <p><span class="spk">LUKE:</span> “We've got maybe ten minutes. The noise from the car park is bringing them. You hear that? That clicking. Listen to the tins.”</p>
@@ -413,14 +430,27 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
   <p class="stage">The video ends.</p>
 </div>
 
+<p>There is one photograph from inside the store. It was taken three minutes after the video stopped, and it is the only image in the recovered material that shows a quiet one close up.</p>
+
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone 13 · Luke Smith · 14 March, 07:34 · IMG_4479.HEIC · phone torch · heavy blur</p>
+
+  <p>A supermarket aisle, lit only by the phone torch. In the foreground, the wire basket of a trolley, half full: tinned tomatoes, chickpeas, a bag of rice. On the floor, dead centre of the frame, lies a single black shoe. Not a pair. One shoe, on its side, the laces still tied.</p>
+
+  <p>At the far end of the aisle, perhaps eight metres away, a figure in a dark coat is caught mid-turn. The head is up. The torchlight catches the left side of the face and the open mouth. The rest of the figure is blurred and the eye cannot hold on it.</p>
+
+  <p>The recovery team enlarged this image. The figure's right arm is raised in front of the body. The hand is open. There is nothing in it. The aisle behind the figure is empty. The aisle in front of the figure — the aisle the camera is standing in — is not.</p>
+</div>
+
 <!-- ============================================================ -->
-<!-- FRAGMENT 6                                                    -->
+<!-- SCENE 4                                                       -->
 <!-- ============================================================ -->
 
-<div class="fragment transcript">
-  <h3>Fragment 6 — Jamie Penrose</h3>
-  <p class="meta">iPhone voice note. Saturday 14 March, 08:04. Duration 2m 51s. Transcribed.</p>
+<h2 class="dateline">Saturday 14 March — 08:04</h2>
+<p class="source">iPhone voice note · Jamie Sier · Stucley Road · 2m 51s · transcribed</p>
 
+<div class="transcript">
   <p>“Okay. Okay. We're in the van. We're moving. Stucley Road. Luke's driving. I'm recording because I don't want to forget this and I don't want to be the only one who remembers it wrong.</p>
 
   <p>“There was a man in the van. Not our van. The van next to ours. A blue Corsa. He was in the driver's seat. Hands on the wheel. Head against the window. I thought he was asleep. I knocked on the glass. He turned his head. His eyes were wrong. Flat. Like a fish. He opened his mouth and there was no sound and then he pressed his face against the glass and he didn't stop pressing.</p>
@@ -429,21 +459,28 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
 
   <p>“We're going back the back way. Luke says not to go through town. He says the roads are a trap. He says we go up the lane and we don't stop for anyone.</p>
 
-  <p>“I've got a trolley full of tinned food and a bag of flour and a packet of coffee and I don't know what any of it means. I've got a wife and a daughter in Stratton. I'm going home. I'm going home and I'm locking the door.”</p>
-
-  <p class="meta">End of recording.</p>
+  <p>“I've got a trolley full of tinned food and a bag of flour and a packet of coffee and I don't know what any of it means. I've got a wife and a son in Stratton. I'm going home. I'm going home and I'm locking the door.”</p>
 </div>
 
-<div class="pagebreak"></div>
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone SE · Jamie Sier · 14 March, 08:11 · IMG_2093.HEIC · taken at close range through a car window</p>
+
+  <p>The driver's window of a blue Corsa, shot from perhaps a metre and a half away. A man's face is pressed flat against the glass, the nose and cheek distorted by the pressure, the mouth open, the lips wet against the window. Both hands are on the steering wheel, quite correctly placed, at ten and two. The interior of the car is tidy. There is a travel mug in the cup holder and a hi-vis vest folded on the passenger seat.</p>
+
+  <p>The eyes are open. The recovery team spent some time on the eyes. In the photograph they are looking past the camera, not at it, and there is nothing behind them at all.</p>
+
+  <p>Jamie Sier took this photograph after Luke Smith had told him to get back in the van. He has not explained why. The most likely answer is that he was frightened, and people photograph what frightens them.</p>
+</div>
 
 <!-- ============================================================ -->
-<!-- FRAGMENT 7                                                    -->
+<!-- SCENE 5                                                       -->
 <!-- ============================================================ -->
 
-<div class="fragment journal">
-  <h3>Fragment 7 — Siobhan Smith</h3>
-  <p class="meta">Family laptop journal. Saturday 14 March, 09:15.</p>
+<h2 class="dateline">Saturday 14 March — 09:15</h2>
+<p class="source">Family laptop journal · Siobhan Smith</p>
 
+<blockquote class="extract">
   <p>Luke is back. He's in the shower. Jamie's gone up the lane to his own house. The van is on the drive and the back is full — tinned fish, tomatoes, rice, pasta, flour, oil, UHT milk, coffee, paracetamol, two catering-size tins of chickpeas, a box of vitamins, a bag of onions that were going soft but were still edible.</p>
 
   <p>He's not talking much. He's shaking. Not badly. But I can see it in his hands when he puts the kettle down.</p>
@@ -457,17 +494,32 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
   <p>I'm going to do that. Then I'm going to make lunch. Then I'm going to sit down with Luke and we're going to make a plan, and the plan is going to be mine as much as his.</p>
 
   <p class="sig">S.</p>
+</blockquote>
+
+<p>While she wrote that, the recovery team found the last ordinary photograph on Siobhan Smith's phone. It is dated the previous August, and it is not part of the outbreak at all. We include it because it is the same view as the final transmitted image, taken from the same window, five months earlier.</p>
+
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone 11 · Siobhan Smith · 17 August, 14:22 · IMG_8842.HEIC · colour, bright sunlight</p>
+
+  <p>The back garden, in summer. The trampoline is centre-frame with Mason and Ivy on it, both airborne, both laughing, Ivy's hair in the air above her head. Behind them the raised beds are full: chard, courgettes, the tomato plants in the polytunnel visible through its plastic. The fence runs along the back of the frame, and beyond the fence the field, and beyond the field the sky, which is blue and has three small clouds in it.</p>
+
+  <p>On the kitchen sill in the foreground, out of focus, is a mug with a chipped rim.</p>
+
+  <p>The recovery team noted the date and did not comment on it. There is nothing in this photograph that a reasonable person would call sinister. It is simply the last photograph on the device that shows the same fence, the same trampoline, and the same field, before the figures came to stand in the field.</p>
 </div>
 
 <!-- ============================================================ -->
-<!-- FRAGMENT 8                                                    -->
+<!-- SCENE 6                                                       -->
 <!-- ============================================================ -->
 
-<div class="fragment transcript">
-  <h3>Fragment 8 — Amanda Trevelyan</h3>
-  <p class="meta">Recovered from broken iPhone, A3073 verge near Binhamy Road, Bude. Voice note. Saturday 14 March, 11:47. Duration 4m 02s. Transcribed. The screen was cracked across the glass. The recording is intact.</p>
+<h2 class="dateline">Saturday 14 March — 11:47</h2>
+<p class="source">Broken iPhone · Fiona Trewin, cottage 14 · voice note · 4m 02s · transcribed</p>
 
-  <p>“I'm recording this because I don't know what else to do. My name is Amanda. I live at Howard Farm Cottages. I'm at the side of the road. I've left my car. I've left my car because the road is blocked. There are cars across the road. There are people in the cars. Not people. I don't know what they are.</p>
+<p>Not everyone at Howard Farm Cottages was on the farm that morning. Fiona Trewin, who lived at number 14, next door to the Smiths, had driven into Bude for a prescription. Her phone was found on 19 March, face down in the grass on the A3073 verge near Binhamy Road. The screen was cracked across the glass. The recording was intact.</p>
+
+<div class="transcript">
+  <p>“I'm recording this because I don't know what else to do. My name is Fiona. I live at Howard Farm Cottages. I'm at the side of the road. I've left my car. I've left my car because the road is blocked. There are cars across the road. There are people in the cars. Not people. I don't know what they are.</p>
 
   <p>“I went to Bude to get my prescription. Blood pressure tablets. I ran out yesterday and I thought it would be fine, I thought the pharmacy would be open. The pharmacy was not open. The door was locked. There was a woman inside, behind the counter, and she was — she was hitting the glass. With her hands. Over and over. She didn't stop when I shouted. She didn't stop when I held up my prescription. She just kept hitting the glass.</p>
 
@@ -478,20 +530,31 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
   <p>“I'm going to try to get back to the cottages. I'm going to walk. It's not far. I know the lane. I know the fields. If anyone finds this, tell my daughter I'm sorry. Tell her I tried to get my tablets. Tell her I'm sorry.</p>
 
   <p>“I can hear them behind me. They're not running. They don't need to run. They just keep coming.”</p>
-
-  <p class="meta">The recording ends. The phone was found face down in the grass. There was no blood on the screen. There was a single set of footprints leading away from the phone, into the field, towards the Neet valley. Amanda Trevelyan was not among the residents present at Howard Farm Cottages on the night of 14 March. She has not been found.</p>
 </div>
 
-<div class="pagebreak"></div>
+<p>There is one photograph on the broken phone from that morning, taken two minutes after the voice note began.</p>
+
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone 8 · Fiona Trewin · 14 March, 11:49 · IMG_1120.JPG · screen cracked, image intact</p>
+
+  <p>The A3073, looking uphill towards Stratton. The road is blocked by four cars arranged across it at odd angles — one of them a silver hatchback with the driver's door open and the hazard lights on. Beyond the cars, the hedge. In the middle distance, standing in the centre of the road and facing the camera, is a woman in a grey coat.</p>
+
+  <p>The woman is perhaps fifteen metres away. Her arms are down at her sides. Her head is level. The face is not clear enough to make out features, but it is clear enough to make out that the colour is wrong — a flat, dusty grey, uniform from the forehead to the chin.</p>
+
+  <p>The recovery team recovered no further images from this phone. The next event on the device is a call to a number saved only as <em>Kate</em>, placed at 11:53 and lasting four seconds, which connected and ended.</p>
+</div>
 
 <!-- ============================================================ -->
-<!-- FRAGMENT 9                                                    -->
+<!-- SCENE 7                                                       -->
 <!-- ============================================================ -->
 
-<div class="fragment transcript">
-  <h3>Fragment 9 — Unattributed</h3>
-  <p class="meta">Phone recovered from a shopping trolley in Morrisons car park. Saturday 14 March, 12:30. Duration 1m 19s.</p>
+<h2 class="dateline">Saturday 14 March — afternoon</h2>
+<p class="source">Unattributed recordings · Morrisons car park and the Budehaven area</p>
 
+<p>In the afternoon the town produced two more documents. The first was recovered from a phone left in a shopping trolley in the Morrisons car park.</p>
+
+<div class="transcript">
   <p class="stage">The recording begins with heavy breathing. A man's voice, whispering.</p>
 
   <p>“—they're not dead. They're not dead. I checked. I checked the one by the trolley bay. He's warm. He's warm and he's breathing and he's not dead. But he's not — he's not in there. His eyes are open and he's looking at me and he's not in there.</p>
@@ -500,17 +563,12 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
 
   <p>“Oh God. Oh God, there's one at the window. It's not running. It's just — it's just looking. It's looking at me and it's smiling. It's not a smile. It's not a smile. It's just—”</p>
 
-  <p class="meta">The recording ends. The screen was unlocked. Battery 4%. The phone's owner was never identified.</p>
+  <p class="stage">The recording ends. The screen was unlocked. Battery 4%.</p>
 </div>
 
-<!-- ============================================================ -->
-<!-- FRAGMENT 10                                                   -->
-<!-- ============================================================ -->
+<p>The second was recovered from a phone on the floor of a bedroom in the Budehaven area. It is a video filmed through a window, and the voices on it are children.</p>
 
-<div class="fragment transcript">
-  <h3>Fragment 10 — Unattributed</h3>
-  <p class="meta">Phone recovered from a bedroom in the Budehaven area. Saturday 14 March, 15:20. Duration 2m 14s. Video, filmed through a window.</p>
-
+<div class="transcript">
   <p class="stage">The camera is filming down onto a residential street. Two children's voices, both young.</p>
 
   <p><span class="spk">CHILD 1:</span> “They're doing it again. Look. They're all doing it again.”</p>
@@ -533,20 +591,20 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
 </div>
 
 <!-- ============================================================ -->
-<!-- FRAGMENT 11                                                   -->
+<!-- SCENE 8                                                       -->
 <!-- ============================================================ -->
 
-<div class="fragment journal">
-  <h3>Fragment 11 — Luke Smith</h3>
-  <p class="meta">Family laptop journal. Saturday 14 March, 16:50.</p>
+<h2 class="dateline">Saturday 14 March — 16:50</h2>
+<p class="source">Family laptop journal · Luke Smith</p>
 
+<blockquote class="extract">
   <p>I've been going over it all afternoon. The town is gone. Not gone as in destroyed. Gone as in there's nothing left that behaves like a town.</p>
 
   <p>They're not fast. They're not smart. But they're not nothing. They're a pressure. They build up. They come at you from the sides. They don't stop when you shout. They don't stop when you hit them. They stop when they're on the ground, and even then they keep moving until they can't.</p>
 
   <p>I've read about this. I've read every book. The thing the books get wrong is the sound. They always describe moaning. It's not moaning. It's a click. A soft click, like someone tapping a fingernail on a table. When there's one, you can ignore it. When there's twenty, it's the loudest sound in the world.</p>
 
-  <p>Jamie's coming back over tonight with Kat and Ellie. They're going to stay in the main house with Hannah and Josh and the kids. My parents are in the lodge. That makes thirteen of us on the farm. Thirteen mouths. The garden is good but it isn't thirteen people good. Not for long.</p>
+  <p>Jamie's coming back over tonight with Alice and Toby. They're going to stay in the main house with Amanda and Josh and the kids. My parents are in the lodge. That makes thirteen of us on the farm. Thirteen mouths. The garden is good but it isn't thirteen people good. Not for long.</p>
 
   <p>The Starlink is still up. I've downloaded the OS maps for the whole of north Cornwall. A medical manual. A water treatment guide. A book on edible plants. Two hundred hours of music, eighty films, every photo we've ever taken. It's all on a drive, copied to a second drive, and I'm going to bury the second drive in a waterproof box under the trampoline. That sounds mad. It is mad. But it's the kind of mad that keeps you alive.</p>
 
@@ -557,21 +615,19 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
   <p>Mason asked me if we were going to be okay. I said yes. He looked at me the way he does. I don't know if he believed me.</p>
 
   <p class="sig">L.</p>
-</div>
-
-<div class="pagebreak"></div>
+</blockquote>
 
 <!-- ============================================================ -->
-<!-- FRAGMENT 12                                                   -->
+<!-- SCENE 9                                                       -->
 <!-- ============================================================ -->
 
-<div class="fragment journal">
-  <h3>Fragment 12 — Siobhan Smith</h3>
-  <p class="meta">Family laptop journal. Sunday 15 March, 21:30.</p>
+<h2 class="dateline">Sunday 15 March — 21:30</h2>
+<p class="source">Family laptop journal · Siobhan Smith</p>
 
+<blockquote class="extract">
   <p>Day two. Everyone is still alive. I'm going to keep writing that sentence at the end of each entry until it stops being true, and then I'm going to keep writing it anyway.</p>
 
-  <p>We had the meeting tonight. All of us in the main house, thirteen people and a dog around Hannah's kitchen table, and Luke stood up and went through the plan on the back of an OS map. He was good. He was calm. He didn't make it sound like a war. He made it sound like a job — a job with shifts and rotas and rules, which is the only way to get people to do anything.</p>
+  <p>We had the meeting tonight. All of us in the main house, thirteen people and a dog around Amanda's kitchen table, and Luke stood up and went through the plan on the back of an OS map. He was good. He was calm. He didn't make it sound like a war. He made it sound like a job — a job with shifts and rotas and rules, which is the only way to get people to do anything.</p>
 
   <p>The rules, as agreed:</p>
 
@@ -581,52 +637,52 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
     <li>Lights out at the windows after dark. No torches outside the fence.</li>
     <li>If you hear a noise in the night, you wake Luke or Josh. You don't go and look.</li>
     <li>Nothing comes through the front door that hasn't been left outside for an hour first.</li>
-    <li>If one of us is bitten, we tell the rest immediately. No secrets. No heroics. Luke made everyone say it out loud. Even my mum. Even Teddy and Bri, in their own words, whatever they understood by it.</li>
+    <li>If one of us is bitten, we tell the rest immediately. No secrets. No heroics. Luke made everyone say it out loud. Even Marilyn. Even Teddy and Bri, in their own words, whatever they understood by it.</li>
     <li>Nobody opens the door to anyone who isn't on the list.</li>
   </ol>
 
   <p>That last one was the one that made everyone quiet. Because we all know what it means. We all know that sooner or later someone will knock, and be a person, and be scared, and we'll have to decide. Luke said the list exists so we don't have to decide in the moment. He said the deciding is what kills people.</p>
 
-  <p>The mood was almost cheerful by the end. That's the strange thing. It felt like a family Christmas, with the van full of food and the fire on and the kids playing under the table. Ivy asked if it was like camping. My dad told a story about the winter of '63 and everyone laughed.</p>
+  <p>The mood was almost cheerful by the end. That's the strange thing. It felt like a family Christmas, with the van full of food and the fire on and the kids playing under the table. Ivy asked if it was like camping. John told a story about the winter of '63 and everyone laughed.</p>
 
   <p>Then I went outside to check the water butts before bed and I stood in the garden and listened. That's when I heard it. Not close. Out past the fence, down the lane, somewhere in the dark. A soft click. Then another. Then a lot of them.</p>
 
   <p>I didn't tell anyone. I checked the gate was bolted, and I came in, and I locked the door, and I wrote this down.</p>
 
   <p class="sig">S.</p>
-</div>
-
-<div class="pagebreak"></div>
+</blockquote>
 
 <!-- ============================================================ -->
-<!-- FRAGMENT 13                                                   -->
+<!-- SCENE 10                                                      -->
 <!-- ============================================================ -->
 
-<div class="fragment transcript">
-  <h3>Fragment 13 — Video Transcript</h3>
-  <p class="meta">Recorded on Siobhan Smith's iPhone. Monday 16 March, 19:12. Location: the Smiths' kitchen, Howard Farm Cottages. Duration 8m 40s. Transcribed excerpts. The recording appears to have been made deliberately — the phone is propped on a fruit bowl and left running.</p>
+<h2 class="dateline">Monday 16 March — 19:12</h2>
+<p class="source">iPhone video · Siobhan Smith · the Smiths' kitchen · 8m 40s · transcribed excerpts</p>
 
-  <p class="stage">Present: Luke Smith, Siobhan Smith, Jamie Penrose, Hannah (Luke's sister), Josh, and Ray Smith (Luke's father). The children are in the main house. A pot of something is steaming on the hob.</p>
+<p>On Monday evening Siobhan Smith propped her phone on a fruit bowl and left it running. The recording is deliberate. It is the only full conversation in the recovered material.</p>
+
+<div class="transcript">
+  <p class="stage">Present: Luke Smith, Siobhan Smith, Jamie Sier, Amanda Allen, Josh Allen and John Smith. The children are in the main house. A pot of something is steaming on the hob.</p>
 
   <p><span class="spk">SIOBHAN:</span> “Say it again for the camera. Start from the beginning.”</p>
 
-  <p><span class="spk">LUKE:</span> “The internet's going. Not gone. Going. Starlink's still up but the Starlink gateways sit in ground stations and the ground stations need power and staff. A few more days and the packets will stop. When the packets stop, I've got the drives. That's it. That's the library.”</p>
+  <p><span class="spk">LUKE:</span> “The internet's going. Not gone. Going. Starlink's still up but the gateways sit in ground stations and the ground stations need power and staff. A few more days and the packets will stop. When the packets stop, I've got the drives. That's it. That's the library.”</p>
 
   <p><span class="spk">JAMIE:</span> “What about the phones? Mobile?”</p>
 
   <p><span class="spk">LUKE:</span> “Look at yours. No bars since yesterday lunchtime. The mast on the A39 will have a generator, but the generator needs fuel, and the fuel needs a road, and the road needs people who aren't standing in it. It's not coming back.”</p>
 
-  <p><span class="spk">HANNAH:</span> “So we're on our own.”</p>
+  <p><span class="spk">AMANDA:</span> “So we're on our own.”</p>
 
   <p><span class="spk">LUKE:</span> “We're not on our own. We're with each other. That's not the same thing as being on our own, but it's not the same thing as having the whole world on speed dial either. I need everyone to understand the difference.”</p>
 
   <p class="stage">Pause. The pot bubbles.</p>
 
-  <p><span class="spk">RAY:</span> “How long?”</p>
+  <p><span class="spk">JOHN:</span> “How long?”</p>
 
   <p><span class="spk">LUKE:</span> “For what?”</p>
 
-  <p><span class="spk">RAY:</span> “For the food. For the garden. How long can we do this?”</p>
+  <p><span class="spk">JOHN:</span> “For the food. For the garden. How long can we do this?”</p>
 
   <p><span class="spk">LUKE:</span> “If we ration properly and the garden keeps producing and the batteries hold out, we can do weeks. Maybe months. We don't need to survive a year. We need to survive until the world figures out how to be the world again. That's a different problem.”</p>
 
@@ -652,30 +708,41 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
 
   <p><span class="spk">LUKE:</span> <span class="stage">(after a pause)</span> “Yeah. I know.”</p>
 
-  <p class="stage">The recording continues for another five minutes. It is mostly practical: the water system, the rationing, whether Hannah's freezer can be run off the battery bank, where the cars should be parked to block the drive. At 26 minutes and 10 seconds, Siobhan can be heard, off-camera, saying something that the microphone barely catches.</p>
+  <p class="stage">The recording continues for another five minutes: the water system, the rationing, whether Amanda's freezer can be run off the battery bank, where the cars should be parked to block the drive. At 26 minutes and 10 seconds, Siobhan can be heard, off-camera, saying something the microphone barely catches.</p>
 
   <p><span class="spk">SIOBHAN, off-camera:</span> “There's someone on the lane.”</p>
 
   <p class="stage">The recording ends.</p>
 </div>
 
-<div class="pagebreak"></div>
-
 <!-- ============================================================ -->
-<!-- FRAGMENT 14                                                   -->
+<!-- SCENE 11                                                      -->
 <!-- ============================================================ -->
 
-<div class="fragment journal">
-  <h3>Fragment 14 — Mason Smith</h3>
-  <p class="meta">Family laptop journal. Tuesday 17 March, 16:05. Typed by Mason, 11, on the family laptop. Spelling as written.</p>
+<h2 class="dateline">Monday 16 March — 19:40</h2>
+<p class="source">Compiler's reconstruction · Howard Lane</p>
 
+<p>The someone on the lane was Fiona Trewin. She had been walking for two days. She came up Howard Lane at twenty to eight in the evening, in the dark, with no coat, no phone and no tablets, and she stopped at the gate because she did not know whether the people inside the farm were still people.</p>
+
+<p>Luke and Jamie went down to the gate with torches. The video from the lane, if there was one, has not been recovered. What we have is the account Luke wrote on Wednesday, and the account Mason wrote on Tuesday, and the fact — recorded by everyone — that John Smith put the kettle on.</p>
+
+<p>Fiona Trewin came into the farmyard at 19:52. She was the fourteenth person on the farm. She cried for a long time. Siobhan gave her tea. She slept in the main house with Amanda and Josh and the children, and she has not been found since.</p>
+
+<!-- ============================================================ -->
+<!-- SCENE 12                                                      -->
+<!-- ============================================================ -->
+
+<h2 class="dateline">Tuesday 17 March — 16:05</h2>
+<p class="source">Family laptop journal · Mason Smith, 11 · spelling as written</p>
+
+<blockquote class="extract">
   <p>dad said we should all keep a record so i am keeping one.</p>
 
   <p>i dont talk much so this is better for me.</p>
 
-  <p>yesterday there was a person on the lane and dad and uncle jamie went to see and it was a woman from the holiday cottage who ran away and she was not a quiet one she was just a scared one and dad brought her into the yard and she cried for a long time and mum gave her tea and she is in the main house now with hannah and she is called amanda and she lost her phone.</p>
+  <p>yesterday there was a person on the lane and dad and uncle jamie went to see and it was a woman from the holiday cottage who ran away and she was not a quiet one she was just a scared one and dad brought her into the yard and she cried for a long time and mum gave her tea and she is in the main house now with amanda and she is called fiona and she lost her phone.</p>
 
-  <p>dad said amanda is a person. he said it like it meant something.</p>
+  <p>dad said fiona is a person. he said it like it meant something.</p>
 
   <p>today i did the fence with dad. the fence is ok. the gate is ok. the water is ok. there are 14 of us now.</p>
 
@@ -693,23 +760,36 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
   <p>i think we should keep it working.</p>
 
   <p class="sig">m.</p>
+</blockquote>
+
+<p>Later that afternoon, somebody in the household — the recovery team believes it was Mason, using his mother's phone — took a photograph of the field beyond the back fence.</p>
+
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone 11 · attributed to Mason Smith · 17 March, 16:20 · IMG_9011.HEIC · landscape · zoomed</p>
+
+  <p>Taken from the garden fence, looking east across the field towards the Neet valley. The light is flat and grey. The field is winter rough: wet grass, a line of rushes, the hedge at the far edge. The camera has been zoomed, so the image is soft and slightly pixelated at the edges.</p>
+
+  <p>In the middle distance, roughly where the field path runs down towards the valley, there are seven figures standing in a loose cluster. They are not walking. They are facing, more or less, towards the camera. They are too far away for faces, but the shapes are legible — adult, upright, still. One of them, the fourth from the left, is holding its head at an angle that is not quite right.</p>
+
+  <p>The recovery team counted the figures four times. There are seven. Mason's journal, written the same afternoon, does not mention them. The journal entry of 21 March, written by his aunt, records him standing at the end of the garden and saying the number eleven. Between 17 and 21 March, the number went from seven to eleven.</p>
 </div>
 
 <!-- ============================================================ -->
-<!-- FRAGMENT 15                                                   -->
+<!-- SCENE 13                                                      -->
 <!-- ============================================================ -->
 
-<div class="fragment journal">
-  <h3>Fragment 15 — Luke Smith</h3>
-  <p class="meta">Family laptop journal. Wednesday 18 March, 23:40.</p>
+<h2 class="dateline">Wednesday 18 March — 23:40</h2>
+<p class="source">Family laptop journal · Luke Smith</p>
 
-  <p>Amanda Trevelyan is asleep in the main house. She walked in from the fields on Monday evening, two days after she recorded that voice note on the A3073, with no phone, no tablets, and a story that doesn't entirely add up. She says she spent two nights in a shed at the bottom of a field and came up through the valley. That's not a walk I'd like to do in March. But she's not lying, I don't think. She's just not telling all of it. Neither would I.</p>
+<blockquote class="extract">
+  <p>Fiona Trewin is asleep in the main house. She walked in from the fields on Monday evening, two days after she recorded that voice note on the A3073, with no phone, no tablets, and a story that doesn't entirely add up. She says she spent two nights in a shed at the bottom of a field and came up through the valley. That's not a walk I'd like to do in March. But she's not lying, I don't think. She's just not telling all of it. Neither would I.</p>
 
-  <p>She knows things about the cottages that I don't — who has a key, what's in the holiday lets, which of the neighbours left and which are still in. She's frightened and she's sharp and she's got a temper, and when my dad suggested she might be a risk she looked at him and said: “Ray, I've lived in that cottage for nineteen years and I've watched you put your bins out every Thursday. I'm not a risk. I'm a neighbour.”</p>
+  <p>She knows things about the cottages that I don't — who has a key, what's in the holiday lets, which of the neighbours left and which are still in. She's frightened and she's sharp and she's got a temper, and when my dad suggested she might be a risk she looked at him and said: “John, I've lived in that cottage for nineteen years and I've watched you put your bins out every Thursday. I'm not a risk. I'm a neighbour.”</p>
 
   <p>My dad put the kettle on.</p>
 
-  <p>Jamie and I went down the lane yesterday. We didn't get to the crossroads. We got to the bottom of the lane, where it meets the hedge, and we stopped and kept the engine running and watched for four minutes. There were nine of them on the road. Not moving. Just standing in a loose line, all facing the same way, like they were waiting for a bus that wasn't coming. One of them turned its head when the van's heater fan clicked over. It couldn't see us from the bottom of the lane. It turned anyway.</p>
+  <p>Jamie and I went down the lane today. We didn't get to the crossroads. We got to the bottom of the lane, where it meets the hedge, and we stopped and kept the engine running and watched for four minutes. There were nine of them on the road. Not moving. Just standing in a loose line, all facing the same way, like they were waiting for a bus that wasn't coming. One of them turned its head when the van's heater fan clicked over. It couldn't see us from the bottom of the lane. It turned anyway.</p>
 
   <p>Jamie said: “They're not organised.”</p>
 
@@ -721,26 +801,39 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
 
   <p>We came back up. I stood on the drive with the van door open and the inverter humming and I looked up at the panels and the dish and the garden and I thought: this is the best-prepared house in the parish and it still isn't enough to be comfortable. It's enough to buy time. That's all any of this is. Buying time.</p>
 
-  <p>Tomorrow I need to go out again. The list is short: flour, salt, oil, any antibiotics left on a shelf anywhere, and a proper look at the pharmacy that Amanda couldn't get into. I want to go to the industrial estate first, the units on the way into town. There are four or five lock-ups there that belong to tradesmen. There'll be tools, diesel, maybe a generator. Things we can trade or use.</p>
+  <p>Tomorrow I need to go out again. The list is short: flour, salt, oil, any antibiotics left on a shelf anywhere, and a proper look at the pharmacy that Fiona couldn't get into. I want to go to the industrial estate first, the units on the way into town. There are four or five lock-ups there that belong to tradesmen. There'll be tools, diesel, maybe a generator. Things we can trade or use.</p>
 
-  <p>Jamie wants to come. Kat doesn't want him to come. Nobody's happy.</p>
+  <p>Jamie wants to come. Alice doesn't want him to come. Nobody's happy.</p>
 
   <p class="sig">L.</p>
+</blockquote>
+
+<p>Luke took one photograph from the bottom of the lane. It is the image the recovery team kept returning to.</p>
+
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone 13 · Luke Smith · 18 March, 13:06 · IMG_4512.HEIC · taken from inside the van, engine running</p>
+
+  <p>The bottom of Howard Lane, seen through the van's windscreen. The hedge on the left, the gatepost on the right, the T-junction beyond. The road is wet and there is a wheelie bin on its side at the far kerb.</p>
+
+  <p>Across the junction, spread in a loose line from the left hedge to the right, are nine figures. They are standing on the tarmac, facing away from the camera, in the direction of Stratton. They are not walking. Several are angled slightly differently from the others, as though they had each stopped mid-step and never started again. The nearest is perhaps twenty metres away.</p>
+
+  <p>In the bottom right of the frame, on the van's dashboard, is a mug. In the bottom left is the corner of a folded OS map.</p>
+
+  <p>The recovery team noted the reflection in the windscreen. In the glass, faintly, over the figures, you can see the interior of the van: a man's hands on the wheel, and a second man in the passenger seat, turned towards him, talking.</p>
 </div>
 
-<div class="pagebreak"></div>
-
 <!-- ============================================================ -->
-<!-- FRAGMENT 16                                                   -->
+<!-- SCENE 14                                                      -->
 <!-- ============================================================ -->
 
-<div class="fragment transcript">
-  <h3>Fragment 16 — Unattributed</h3>
-  <p class="meta">Phone recovered from a vehicle on the Bude Canal towpath. Thursday 19 March, 10:02. Video. Duration 1m 44s.</p>
+<h2 class="dateline">Thursday 19 March — 10:02</h2>
+<p class="source">iPhone video · unattributed · vehicle near the Bude Canal · 1m 44s · transcribed</p>
 
+<div class="transcript">
   <p class="stage">The footage is shaky, filmed from inside a car, through a windscreen. The car is stopped on a minor road near the canal. A young man's voice, high and fast.</p>
 
-  <p><span class="spk">VOICE:</span> “I'm not going anywhere near the town. I'm not going anywhere near it. I'm going to go down the canal path on foot, all the way up to the lock, and there's a footbridge, and then I'm across the river and I'm gone. I've got water and I've got a phone and that's it. That's enough. That's enough to get to my sister's in Launceston.</p>
+  <p><span class="spk">VOICE:</span> “I'm not going anywhere near the town. I'm not going anywhere near it. I'm going to go down the canal path on foot, all the way up to the lock, and there's a footbridge, and then I'm across the river and I'm gone. I've got water and I've got a phone and that's it. That's enough. That's enough to get to my sister's in Launceston.”</p>
 
   <p class="stage">The camera is lifted. Through the windscreen, a figure walks slowly across the road ahead, from left to right. Then another. Then another. They are moving in the same direction, all of them, all the same way.</p>
 
@@ -756,17 +849,32 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
 
   <p><span class="spk">VOICE:</span> “I can't help him. I can't help him. I'm sorry.”</p>
 
-  <p class="meta">The video ends. The phone was recovered from the footwell of the vehicle. The driver has not been identified.</p>
+  <p class="stage">The video ends. The phone was recovered from the footwell of the vehicle. The driver has not been identified.</p>
+</div>
+
+<p>A single photograph was taken from the same phone at 10:04, two minutes after the video ended.</p>
+
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone X · unattributed · 19 March, 10:04 · IMG_0447.JPG · taken from a car window, moving</p>
+
+  <p>The Bude Canal towpath, looking north. The water is on the left, flat and brown. The path is on the right, a pale strip of gravel between the canal and the hedge.</p>
+
+  <p>Halfway up the path, a man is running away from the camera. He is wearing a grey hoodie and jeans. He is caught mid-stride, one foot off the ground. He has turned his head to look back over his shoulder.</p>
+
+  <p>Behind him, in the distance, on the same path, there are three figures walking. There is no urgency in the way they are walking. There is no urgency in the way anyone in any of these images is walking.</p>
+
+  <p>The recovery team could not identify the man in the hoodie. He has not been reported missing. He has not been reported found.</p>
 </div>
 
 <!-- ============================================================ -->
-<!-- FRAGMENT 17                                                   -->
+<!-- SCENE 15                                                      -->
 <!-- ============================================================ -->
 
-<div class="fragment journal">
-  <h3>Fragment 17 — Siobhan Smith</h3>
-  <p class="meta">Family laptop journal. Friday 20 March, 20:15.</p>
+<h2 class="dateline">Friday 20 March — 20:15</h2>
+<p class="source">Family laptop journal · Siobhan Smith</p>
 
+<blockquote class="extract">
   <p>Luke and Jamie are back. It took them six hours to do a trip that should have taken ninety minutes, and they came back with flour, salt, a box of oil, four litres of diesel, a small generator, and half a strip of antibiotics that Luke found in a vet's cabinet in the industrial estate, which he says he doesn't want to use unless we absolutely have to, and which I have hidden in a place that nobody except me knows about.</p>
 
   <p>They didn't talk for the first hour. Then Jamie told me. They got as far as the turning on the A3073 and there was a group of them across the road, maybe fifteen, and they had to go back round through the industrial estate, and on the way back through they saw a man inside one of the units, alive, in a workshop, and he shouted to them and asked them to take him with them and Luke said no.</p>
@@ -784,25 +892,36 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
   <p>Ivy has stopped asking about the trampoline.</p>
 
   <p class="sig">S.</p>
+</blockquote>
+
+<p>Luke's phone contains one photograph from that afternoon. The recovery team found it among the images from the industrial estate.</p>
+
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone 13 · Luke Smith · 20 March, 14:32 · IMG_4531.HEIC · taken from the van, at distance</p>
+
+  <p>A row of light-industrial units on a wet tarmac yard. The units are grey metal, roller-shuttered, with a faded sign above the third one reading <em>J. ROWE &amp; SON — FABRICATION</em>. The third shutter is down to about the height of a man's chest.</p>
+
+  <p>In the gap under the shutter, there is a face. A man, perhaps fifty, greying, looking out towards the camera. One hand is visible on the bottom edge of the shutter, holding it up. The other hand is braced against the doorframe.</p>
+
+  <p>The rest of the yard is empty. The recovery team noted that the photograph is perfectly steady. It is not blurred and it is not tilted. Luke Smith stopped the van, wound down the window, and took a photograph of this man before driving away.</p>
 </div>
 
-<div class="pagebreak"></div>
-
 <!-- ============================================================ -->
-<!-- FRAGMENT 18                                                   -->
+<!-- SCENE 16                                                      -->
 <!-- ============================================================ -->
 
-<div class="fragment journal">
-  <h3>Fragment 18 — Hannah</h3>
-  <p class="meta">Family laptop journal (Hannah used Siobhan's login). Saturday 21 March, 14:30.</p>
+<h2 class="dateline">Saturday 21 March — 14:30</h2>
+<p class="source">Family laptop journal · Amanda Allen · using Siobhan's login</p>
 
+<blockquote class="extract">
   <p>I'm writing this because Siobhan said we should all write something and I've been putting it off for a week.</p>
 
   <p>I don't agree with my brother. There. That's the thing I've been not writing.</p>
 
   <p>I don't think we should stay. I think we should take the cars and go north, to Mum's cousin in Devon, or further, to somewhere with fewer people in it. Luke says the roads are a trap. Luke says the roads are where everyone dies. But the farm is a trap too, it's just a slower one. We're on a dead-end lane with one way out and every day there are more of them at the bottom of it.</p>
 
-  <p>I said this last night and Josh said “where would we even go” and I didn't have an answer, and Luke didn't shout, he just said: “Hannah, I'll go anywhere you want to go, the day you can tell me what's at the other end of it.” And I couldn't tell him. And that's the whole argument, really. That's the entire thing. He's right and I hate it.</p>
+  <p>I said this last night and Josh said “where would we even go” and I didn't have an answer, and Luke didn't shout, he just said: “Amanda, I'll go anywhere you want to go, the day you can tell me what's at the other end of it.” And I couldn't tell him. And that's the whole argument, really. That's the entire thing. He's right and I hate it.</p>
 
   <p>The kids are coping better than the adults. Teddy has made a game of the fence check. Bri doesn't understand but she's happy, she's got her cousins and a garden and a dog. Ivy is quiet. Mason is quieter. I watched him this morning standing at the far end of the garden just looking out at the field for about ten minutes, completely still, and when I asked what he was doing he said: “Counting.”</p>
 
@@ -812,17 +931,30 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
 
   <p>There were eleven. I counted on my way back to the house. There were eleven.</p>
 
-  <p class="sig">H.</p>
+  <p class="sig">A.</p>
+</blockquote>
+
+<p>Amanda Allen took a photograph of the field that morning. It is the last photograph taken from the farm that shows the field in daylight.</p>
+
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone 12 · Amanda Allen · 21 March, 10:15 · IMG_6603.HEIC · landscape · clear morning</p>
+
+  <p>The field beyond the back fence, taken from the garden, looking east. The grass is wet. The hedge at the far side is dark and thick and the sky above it is pale and clear.</p>
+
+  <p>The eleven figures are in a line along the hedge, evenly spaced, perhaps twenty metres apart, facing the house. They are not moving. They are not clustered. They are spread out in a way that looks, from this angle, deliberate.</p>
+
+  <p>In the foreground of the photograph, at the bottom of the frame, the top rail of the garden fence runs from left to right. The recovery team noted that the fence is intact. It has not been climbed. In the eleven days the field was watched, nobody ever recorded one of the quiet ones crossing the fence.</p>
 </div>
 
 <!-- ============================================================ -->
-<!-- FRAGMENT 19                                                   -->
+<!-- SCENE 17                                                      -->
 <!-- ============================================================ -->
 
-<div class="fragment transcript">
-  <h3>Fragment 19 — Unattributed</h3>
-  <p class="meta">Phone recovered from a property on the northern edge of Bude. Saturday 21 March, 16:48. Video. Duration 3m 22s. Filmed from an upstairs window. The footage shows a chase.</p>
+<h2 class="dateline">Saturday 21 March — 16:48</h2>
+<p class="source">iPhone video · unattributed · northern edge of Bude · 3m 22s · filmed from an upstairs window</p>
 
+<div class="transcript">
   <p class="stage">The camera is steady, braced against a window frame. Below, a residential street. A young woman in a high-vis jacket — a delivery rider, helmet still on, backpack still on — comes into frame from the left at a jog.</p>
 
   <p class="stage">Behind her, at the far end of the street, five figures emerge from a side road. They are walking.</p>
@@ -848,25 +980,34 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
   <p class="stage">She does not scream. That is the thing we keep coming back to, in the recovery team. She does not scream. She stands in the middle of the road with her arms out, like someone waiting to be told off, and she says something that the phone's microphone does not catch.</p>
 
   <p class="stage">Then the street is full of them and the camera is pulled away from the window and the recording ends.</p>
-
-  <p class="meta">The rider's delivery backpack was recovered eleven days later, in a garden on the same street. Her name has not been released.</p>
 </div>
 
-<div class="pagebreak"></div>
+<p>The same phone contains one further photograph, taken the next morning from the same window.</p>
+
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone 12 · unattributed · 22 March, 08:12 · IMG_1208.HEIC · morning light</p>
+
+  <p>The same residential street, empty. The bins are out. A cat sits on a wall at the left of the frame, looking towards the camera.</p>
+
+  <p>In the middle of the road, alone, lies a high-vis jacket. It is spread out flat, arms out, exactly as if a person had been wearing it and then simply stopped. There is no other clothing. There is no blood that the recovery team could find in the image. There is no one else in the street.</p>
+
+  <p>The cat is the only living thing in the photograph. The recovery team noted that the cat is looking at the camera, not at the jacket. They noted this and had no idea what to do with it.</p>
+</div>
 
 <!-- ============================================================ -->
-<!-- FRAGMENT 20                                                   -->
+<!-- SCENE 18                                                      -->
 <!-- ============================================================ -->
 
-<div class="fragment journal">
-  <h3>Fragment 20 — Siobhan Smith</h3>
-  <p class="meta">Family laptop journal. Sunday 22 March, 22:50.</p>
+<h2 class="dateline">Sunday 22 March — 22:50</h2>
+<p class="source">Family laptop journal · Siobhan Smith</p>
 
+<blockquote class="extract">
   <p>The garden meeting. This is what it came to. We sat in the kitchen and talked about vegetables like it was a war cabinet.</p>
 
   <p>The beds are producing: kale, chard, the last of the leeks, some carrots that are small but sweet, salad leaves, the herbs. The polytunnel has tomatoes coming on and a lot of things that aren't ready. The potatoes aren't in yet. That's the thing that's bothering Luke. He says we planted for a summer that isn't going to happen the way we thought it would and we should have put the potatoes in earlier.</p>
 
-  <p>We decided: harvest the lot. Everything that's ready, take it now. Nothing left in the ground for the quiet ones to stand on and nothing to be lost if we have to leave in a hurry. Hannah said that if we harvest everything now we'll have nothing in three weeks. Luke said three weeks is a fantasy and we need to be thinking in days. They argued. My dad told them both to shut up and said he'd been growing vegetables since before either of them were born and that you don't harvest a leek until you want it, but if you want it now, then you want it now.</p>
+  <p>We decided: harvest the lot. Everything that's ready, take it now. Nothing left in the ground for the quiet ones to stand on and nothing to be lost if we have to leave in a hurry. Amanda said that if we harvest everything now we'll have nothing in three weeks. Luke said three weeks is a fantasy and we need to be thinking in days. They argued. John told them both to shut up and said he'd been growing vegetables since before either of them were born and that you don't harvest a leek until you want it, but if you want it now, then you want it now.</p>
 
   <p>We harvested. All of us, in the dark, with headtorches, in the rain. Thirteen people and a garden. Ivy pulled carrots and put them in a bucket and didn't say a word. Mason did the whole polytunnel by himself. At the end we had eleven crates of produce on the kitchen floor and everyone stood around looking at it like it was gold.</p>
 
@@ -879,16 +1020,29 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
   <p>He said it in the same voice he uses for everything. I've been married to him for fifteen years and I still can't always tell the difference between calm and frightened with him.</p>
 
   <p class="sig">S.</p>
+</blockquote>
+
+<p>Siobhan Smith photographed the kitchen floor before they cleared it.</p>
+
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone 11 · Siobhan Smith · 22 March, 21:48 · IMG_9034.HEIC · phone flash, low light</p>
+
+  <p>A kitchen floor, seen from standing height. Eleven plastic crates arranged in three rows. Kale and chard, a lot of it. Leeks laid flat, their roots still muddy. Carrots in a bucket. A crate of tomatoes, pale and not quite ripe. Herbs. Some potatoes, small ones. A single crate at the back holds nothing but onions.</p>
+
+  <p>Around the crates, at the edges of the frame, are feet. Nine pairs of feet, in wellies and trainers and one pair of children's light-up shoes, all pointing inwards towards the produce.</p>
+
+  <p>The recovery team noted that the floor is clean and the crates are neat. This is not what a panic looks like. This is what a household looks like when it has been told what to do and has done it.</p>
 </div>
 
 <!-- ============================================================ -->
-<!-- FRAGMENT 21                                                   -->
+<!-- SCENE 19                                                      -->
 <!-- ============================================================ -->
 
-<div class="fragment journal">
-  <h3>Fragment 21 — Luke Smith</h3>
-  <p class="meta">Family laptop journal. Monday 23 March, 20:58.</p>
+<h2 class="dateline">Monday 23 March — 20:58</h2>
+<p class="source">Family laptop journal · Luke Smith</p>
 
+<blockquote class="extract">
   <p>Last night there were figures in the field. Not on the lane. In the field, past the back fence, standing in the dark where the fence meets the hedge. Eleven of them. Mason counted.</p>
 
   <p>They didn't do anything. They stood there. They stood there until it got light. When Josh went out at six with a torch they were still there, in the same positions, facing the house. Josh shone the torch at them. They didn't react. He came back in. When he went out again at seven they were gone.</p>
@@ -908,41 +1062,44 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
   <p>I'm tired. I'm going to bed.</p>
 
   <p class="sig">L.</p>
+</blockquote>
+
+<!-- ============================================================ -->
+<!-- SCENE 20                                                      -->
+<!-- ============================================================ -->
+
+<h2 class="dateline">Monday 23 March — 21:47</h2>
+<p class="source">Starlink terminal log · Howard Farm Cottages · outbound image, single file, 1.2 MB</p>
+
+<p>At 21:47 Luke Smith transmitted one image. It was the last packet to leave Howard Farm Cottages.</p>
+
+<div class="photo">
+  <h4>Photograph — Transmitted</h4>
+  <p class="meta">iPhone 13 · Luke Smith · 23 March, 21:45 · IMG_4588.HEIC · outbound via Starlink · no caption</p>
+
+  <p>Taken from the kitchen window, looking out over the back garden. In the foreground: the kitchen sill, a mug, a folded tea towel. Midground: the trampoline, the raised beds — harvested and bare — the polytunnel, the fence.</p>
+
+  <p>Background: the field beyond the fence, at the limit of the torchlight. Eleven figures are standing in a loose line along the hedge, facing the house. None of them is moving. The torchlight catches the nearest three. The rest are shapes against the dark.</p>
+
+  <p>The trampoline is empty. The garden is tidy. The gate is closed.</p>
+
+  <p>No text was transmitted with the image. The terminal remained powered and pointed at the sky for a further eighteen hours. It received data. It sent nothing else.</p>
 </div>
 
-<div class="pagebreak"></div>
-
 <!-- ============================================================ -->
-<!-- FRAGMENT 22                                                   -->
+<!-- SCENE 21                                                      -->
 <!-- ============================================================ -->
 
-<div class="fragment">
-  <h3>Fragment 22 — Final Transmitted Packet</h3>
-  <p class="meta">Starlink terminal log, Howard Farm Cottages. Monday 23 March, 21:47. Outbound image, single file, 1.2 MB.</p>
+<h2 class="dateline">Tuesday 24 March — 04:12</h2>
+<p class="source">iPhone voice note · Luke Smith · duration 11 seconds</p>
 
-  <p>The image is a photograph taken from the kitchen window of the Smith residence, looking out over the back garden. In the foreground: the kitchen sill, a mug, a folded tea towel. Midground: the trampoline, the raised beds — harvested and bare — the polytunnel, the fence. Background: the field beyond the fence, at the limit of the torchlight, where eleven figures are standing in a loose line, facing the house. None of them is moving.</p>
-
-  <p>No caption. No text was transmitted with the image.</p>
-
-  <p>The terminal remained powered and pointed at the sky for a further eighteen hours. It received data. It sent nothing else.</p>
-</div>
-
-<!-- ============================================================ -->
-<!-- FRAGMENT 23                                                   -->
-<!-- ============================================================ -->
-
-<div class="fragment transcript">
-  <h3>Fragment 23 — Luke Smith</h3>
-  <p class="meta">iPhone voice note. Tuesday 24 March, 04:12. Duration 11 seconds.</p>
-
+<div class="transcript">
   <p class="stage">The recording is very quiet. Luke Smith is whispering. There is the sound of a door being eased open, and then of nothing at all.</p>
 
   <p><span class="spk">LUKE:</span> “Siobhan. Siobhan, wake up. They're in the garden.”</p>
 
   <p class="stage">The recording ends.</p>
 </div>
-
-<div class="pagebreak"></div>
 
 <!-- ============================================================ -->
 <!-- COMPILER'S NOTE — WHAT THE MATERIAL SHOWS                     -->
@@ -955,11 +1112,13 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
 
   <p>The Starlink terminal logged outbound packets until 21:47 on 23 March. The last packet was the image of the field. The terminal continued to receive data until the following afternoon. It then went silent. The recovery team found it still drawing 34 watts from a battery bank at 41% and falling, still pointed at the clear sky, still connected — to a satellite, and to nothing else.</p>
 
-  <p>The laptop was found on the kitchen table, open, screen locked, battery at 11%. Fourteen journal files. The last entry was Luke Smith's, written at 20:58 on 23 March.</p>
+  <p>The laptop was found on the kitchen table, open, screen locked, battery at 11%. Sixteen journal files. The last entry was Luke Smith's, written at 20:58 on 23 March.</p>
 
   <p>Luke Smith's iPhone was found in the plant room, plugged into a charging cable. The voice note at 04:12 on 24 March was the most recent file on the device.</p>
 
   <p>The front door of the house was unlocked. There was no sign of forced entry. There were no signs of violence anywhere in the house. The kitchen was tidy. Washing-up had been done and left on the rack. There was a pot of something on the cold hob, and a note on the fridge in a child's handwriting that said: <strong>WE ARE IN THE GARDEN.</strong></p>
+
+  <p>The recovery team photographed the note. It is a single sheet of lined paper, held to the fridge door with a magnet in the shape of a tractor. The handwriting is careful and large. The words are in blue felt-tip. The lettering is the lettering of an eight-year-old. Below the words, in the same hand, there is a drawing of what appears to be a dog.</p>
 
   <p>The back door was open onto the garden. The garden had been harvested — properly harvested, not stripped. The trampoline was intact. The fence was intact. The gate was bolted from the inside.</p>
 
@@ -967,9 +1126,9 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
 
   <p>The Openreach van, LV71 KXR, was not on the drive when the recovery team arrived. It was found three days later in the Morrisons car park, Stucley Road, Bude. There was a body inside it, in the driver's seat, adult male, not identified. The dashcam had been removed. The van's battery was at 9% and the inverter was still running.</p>
 
-  <p>Amanda Trevelyan was not among the residents present at the house on 24 March, and has not been found. Neither has anyone else from Howard Farm Cottages — not Ray or Pauline Smith, not Hannah or Josh or Teddy or Bri, not Jamie, Kat or Ellie Penrose.</p>
+  <p>Fiona Trewin was not among the residents present at the house on 24 March, and has not been found. Neither has anyone else from Howard Farm Cottages — not John or Marilyn Smith, not Amanda or Josh Allen or Teddy or Bri, not Jamie Sier or Alice or Toby.</p>
 
-  <p>Thirteen people. One dog. One house. One garden.</p>
+  <p>Fourteen people. One dog. One house. One garden.</p>
 
   <p>The garden was harvested. The trampoline was intact. The front door was unlocked.</p>
 
@@ -1000,15 +1159,17 @@ Amanda Trevelyan, 58. Resident of cottage 14. Not a relative. Not a friend. A ne
 
     <li><strong>The eleven in the field.</strong> They became a landmark. Other survivors in the valley would have seen them too. Cross-reference the field path from the Neet valley — who else walked it?</li>
 
-    <li><strong>Amanda Trevelyan's second account.</strong> She has already been shown to be holding something back. A second, private recording from her — found later, on a different device — would let the reader see the gap between what she said and what she did.</li>
+    <li><strong>Fiona Trewin's second account.</strong> She has already been shown to be holding something back. A second, private recording from her — found later, on a different device — would let the reader see the gap between what she said and what she did.</li>
 
     <li><strong>The neighbours.</strong> The holiday cottages on the farm were let to people from outside Cornwall. Where did they go? A found phone in one of the lets gives you a completely different perspective on the same lane.</li>
 
     <li><strong>The road north.</strong> If the Smiths left, the A39 is the only realistic route. A scene of another survivor coming south on the A39 and finding the road already stripped would make the decision concrete.</li>
 
-    <li><strong>Mason's notebook.</strong> He is the most interesting narrator you have and the least used. A longer sequence from him in Chapter Two — the counting, the quiet observations — would carry the emotional weight without any gore at all.</li>
+    <li><strong>Mason's notebook.</strong> He is the most interesting narrator you have and the least used. A longer sequence from him in Chapter Two — the counting, the quiet observations, the photographs — would carry the emotional weight without any gore at all.</li>
 
     <li><strong>The second drive.</strong> It was buried and recovered. Whoever recovered it had the password. That means Siobhan's book survived — which means someone read it. Decide who.</li>
+
+    <li><strong>The note on the fridge.</strong> Somebody wrote it and somebody photographed it. In Chapter Two, ask who was still in the house when it was written — and whether the dog was ever found.</li>
   </ol>
 </div>
 
