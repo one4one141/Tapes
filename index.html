@@ -19,7 +19,7 @@
   /* ---------- TITLE PAGE ---------- */
   .titlepage {
     text-align: center;
-    padding-top: 28%;
+    padding-top: 26%;
     page-break-after: always;
   }
   .titlepage .series {
@@ -27,7 +27,7 @@
     letter-spacing: 0.28em;
     text-transform: uppercase;
     color: #555;
-    margin-bottom: 2.5em;
+    margin-bottom: 2.4em;
   }
   .titlepage h1 {
     font-size: 22pt;
@@ -51,7 +51,7 @@
   .titlepage .chapname {
     font-size: 13pt;
     font-style: italic;
-    margin-bottom: 3.5em;
+    margin-bottom: 3.2em;
   }
   .titlepage .src {
     font-size: 9.5pt;
@@ -105,7 +105,7 @@
     letter-spacing: 0.16em;
     text-transform: uppercase;
     font-weight: bold;
-    margin: 2.4em 0 0.3em 0;
+    margin: 2.2em 0 0.3em 0;
     padding-bottom: 0.3em;
     border-bottom: 1px solid #bbb;
     page-break-after: avoid;
@@ -116,6 +116,23 @@
     color: #444;
     margin: 0.4em 0 0.9em 0;
     page-break-after: avoid;
+  }
+
+  /* ---------- DAY HEADINGS ---------- */
+  h3.day {
+    font-size: 13pt;
+    font-weight: normal;
+    font-style: italic;
+    text-align: center;
+    margin: 2.2em 0 0.2em 0;
+  }
+  .daydate {
+    font-size: 9pt;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-align: center;
+    color: #666;
+    margin-bottom: 1.6em;
   }
 
   /* ---------- PROSE ---------- */
@@ -181,6 +198,27 @@
   .compiler p { margin-bottom: 0.7em; }
   .compiler p:last-child { margin-bottom: 0; }
 
+  /* ---------- RADIO LOG ---------- */
+  .radio {
+    background: #1a1a1a;
+    color: #e8e8e8;
+    padding: 1em 1.2em;
+    margin: 1.4em 0;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 9.5pt;
+    line-height: 1.5;
+    page-break-inside: avoid;
+  }
+  .radio h4 {
+    font-size: 8.5pt;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 0.6em 0;
+    color: #aaa;
+    font-family: Georgia, serif;
+  }
+  .radio p { margin-bottom: 0.55em; }
+
   /* ---------- LISTS ---------- */
   ol.rules { margin: 0 0 1em 1.4em; padding: 0; }
   ol.rules li { margin-bottom: 0.55em; }
@@ -220,9 +258,9 @@
   <hr class="rule">
   <div class="sub">A Documentary Reconstruction of the Bude Outbreak</div>
   <div class="vol">Volume One</div>
-  <div class="chapname">Chapter One — “The Long Fortnight”</div>
-  <div class="src">Compiled from recovered journals, voice notes, video files,<br>
-  photographs, and one broken iPhone.<br><br>
+  <div class="chapname">Chapter One — “The First Week”</div>
+  <div class="src">Compiled at the Poughill Settlement, five years and four months after the outbreak.<br><br>
+  From journals, voice notes, video files, photographs, and one broken iPhone.<br>
   Howard Farm Cottages, Howard Lane, Stratton, Bude, Cornwall, EX23</div>
 </div>
 
@@ -232,15 +270,33 @@
 
 <h2 class="section">Compiler's Note — Method and Sources</h2>
 
-<p>This volume reconstructs the first eleven days of the outbreak in north-east Cornwall. It is not a dramatisation. Every line of speech reproduced here was recorded by a survivor on a device that was later recovered.</p>
+<p>This is the first volume of a reconstruction. It has been compiled at the Poughill settlement, which stands on the high ground north of Bude, and it draws on material recovered from Howard Farm Cottages on Howard Lane in Stratton.</p>
 
-<p>The <strong>family laptop</strong> — an HP Pavilion, recovered from the kitchen table at the Smith residence, screen locked, battery at 11% — contained sixteen journal files and a folder of downloaded reference material. The <strong>two iPhones</strong> belonging to Luke and Siobhan Smith were recovered from the plant room, both on charge, one still playing a paused voice note. A <strong>third iPhone</strong>, broken across the glass, attributed to Fiona Trewin of cottage 14, was recovered from the A3073 verge near Binhamy Road on 19 March. The <strong>Openreach electric van</strong>, registration LV71 KXR, was recovered from the Morrisons car park on 27 March with the body of an unidentified adult male inside. The <strong>Starlink terminal</strong> was still powered and pointed at the sky when the recovery team arrived; it had logged outbound packets until the evening of 23 March.</p>
+<p>The survey team from Poughill went down Howard Lane on 14 July, in the fifth year after the outbreak. They did not come back. The material they recovered before they went into the field was transmitted to the settlement that afternoon and is the basis of this account.</p>
+
+<p>The sources are as follows. The <strong>family laptop</strong> — an HP Pavilion, recovered from the kitchen table at the Smith residence, screen locked, battery flat — contained sixteen journal files and a folder of downloaded reference material. The <strong>two iPhones</strong> belonging to Luke and Siobhan Smith were recovered from the plant room. A <strong>third iPhone</strong>, broken across the glass, attributed to Fiona Trewin of cottage 14, was recovered from the A3073 verge near Binhamy Road on 19 March, in the first week after the broadcast. The <strong>Openreach electric van</strong>, registration LV71 KXR, was recovered from the Morrisons car park on 27 March, with the body of an unidentified adult male inside. The <strong>Starlink terminal</strong> was still mounted on the gable end when the survey team arrived. The settlement's technicians rigged it to a battery and it still acquired a satellite signal. There was no one at the other end to answer.</p>
 
 <p>The iPhones between them held four thousand one hundred and twelve photographs. Most are ordinary: garden photographs, holiday photographs, a trampoline, a dog, a child's school project. A small number are reproduced here, described rather than shown, because the surviving files remain in evidence. We have described them as fully as we can — what is in the frame, what is not, and what we noticed afterwards.</p>
 
-<p>We have made no attempt to resolve the contradictions between accounts. Where survivors disagree about what they saw, we have let the disagreement stand.</p>
+<p>We have made no attempt to resolve contradictions. Where survivors disagree about what they saw, we have let the disagreement stand.</p>
 
-<p><em>We do not know how this ends.</em></p>
+<p><em>We do not know what happened to the Smiths. We do not know what happened to the survey team. This volume ends where the record ends.</em></p>
+
+<div class="pagebreak"></div>
+
+<!-- ============================================================ -->
+<!-- COMPILER'S NOTE — THE OUTBREAK BEFORE                         -->
+<!-- ============================================================ -->
+
+<h2 class="section">Compiler's Note — The Outbreak Before</h2>
+
+<p>The outbreak did not begin in Bude. It did not begin in Cornwall. For the first two weeks of March it was a city problem, and people in the west country watched it on the television the way people watch weather in another county.</p>
+
+<p>The first reports came in the last week of February. A cluster of patients in east London with a fever and a violent encephalitis. Then Manchester. Then Bristol. By 4 March the hospitals in the cities were reporting that the illness was not behaving like an illness. The dead were not staying dead. The government's language was careful and the newsreaders' faces were careful, and nobody in the studios or the press briefings would use the word that everyone was thinking.</p>
+
+<p>On Friday 6 March, schools across England were closed until further notice. The measure was announced as a precaution. Workers in critical roles — health, utilities, telecoms, food, transport — were told to continue. A letter was issued to those workers. Luke Smith had one. It was on the kitchen noticeboard when the survey team arrived, five years later, pinned under a magnet in the shape of a tractor.</p>
+
+<p>By Monday 9 March, when this chapter begins, the outbreak had been in the cities for twelve days. It had not yet reached north Cornwall in any numbers that anyone had reported. The shops were still open. The roads were still open. The internet still worked. That Monday was the last ordinary day.</p>
 
 <div class="pagebreak"></div>
 
@@ -274,15 +330,13 @@ Jamie Sier, 44. Openreach colleague and friend of Luke. Lives on the western edg
 
 <p>Stratton is not Bude. This distinction matters, and it matters early.</p>
 
-<p>Bude is a seaside town of around ten thousand people at the mouth of the River Neet, a town shaped by three things: the sea, the canal, and the holiday trade. The breakwater was built in the 1820s to make a harbour out of an unsheltered coast, and the canal was cut inland to carry sand and lime out to the farms. The canal never made anyone rich and the harbour never became a port. What Bude became instead was a place people came to in July and August. By the twenty-first century most of its income arrived on the A39 and left again in September.</p>
-
-<p>Stratton is the older settlement, up the hill, inland, higher. It appears in the Domesday Book. In May 1643 it was the site of a battle — the Cornish royalists broke the Earl of Stamford's army in the hedges and lanes east of the village, and the slaughter was done with clubs and farm tools. The village remembers this in a small way, the way old places remember things: a plaque, a lane called the Battle, a field where nobody builds. Stratton Hospital, the community hospital serving the whole area, sits between the two settlements. The A3073 runs from the town up towards the village. Between them are the industrial estate, the school, the supermarket, and about a mile and a half of ordinary English road.</p>
+<p>Bude is a seaside town of around ten thousand people at the mouth of the River Neet, a town shaped by the sea, the canal, and the holiday trade. In March it is quiet and grey and most of its income has not yet arrived. Stratton is the older settlement, up the hill, inland, higher. It appears in the Domesday Book. In May 1643 it was the site of a battle — the Cornish royalists broke the Earl of Stamford's army in the hedges and lanes east of the village, and the slaughter was done with clubs and farm tools. The village remembers this in a small way: a plaque, a lane called the Battle, a field where nobody builds. Stratton Hospital sits between the two settlements. The A3073 runs from the town up towards the village. Between them are the industrial estate, the school, the supermarket, and about a mile and a half of ordinary English road.</p>
 
 <p>Howard Farm was a working farm until the 1990s, when the buildings were converted: the old farmhouse to a family home, the barns and outbuildings to a cluster of cottages, some lived in, some let to holidaymakers. The lane to it is narrow, hedged on both sides, and comes to a dead end at the farmyard. There is one vehicle access. On foot there are field paths: east down towards the Neet valley, north up onto the high ground behind Stratton.</p>
 
-<p>The Smiths' house is a single-storey self-build at the eastern edge of the cluster, set back from the lane. Luke Smith built it over four years, with his own hands and a great deal of help from his father and from Jamie Sier. Fifty photovoltaic panels cover the south-facing roof and the detached garage array. Large lithium battery storage sits in a plant room off the utility. A Starlink dish is mounted on the gable end. At the back is a large garden — raised beds, a polytunnel, a water butt system fed from the roof, and, in the middle of the lawn, a trampoline.</p>
+<p>The Smiths' house is a single-storey self-build at the eastern edge of the cluster, set back from the lane. Luke Smith built it over four years with his own hands and a great deal of help from his father and from Jamie Sier. Fifty photovoltaic panels cover the south-facing roof and the detached garage array. Large lithium battery storage sits in a plant room off the utility. A Starlink dish is mounted on the gable end. At the back is a large garden — raised beds, a polytunnel, a water butt system fed from the roof, and, in the middle of the lawn, a trampoline.</p>
 
-<p>When the recovery team arrived, the trampoline was the only thing in the garden still exactly where it should have been.</p>
+<p>When the survey team arrived, the trampoline was the only thing in the garden still exactly where it should have been.</p>
 
 <!-- ============================================================ -->
 <!-- CHAPTER HEADING                                               -->
@@ -290,198 +344,183 @@ Jamie Sier, 44. Openreach colleague and friend of Luke. Lives on the western edg
 
 <div class="chapter">
   <div class="chlabel">Chapter One</div>
-  <h1>The Long Fortnight</h1>
-  <div class="chno">14 – 24 March</div>
+  <h1>The First Week</h1>
+  <div class="chno">9 – 13 March</div>
 </div>
 
 <!-- ============================================================ -->
-<!-- SCENE 1                                                       -->
+<!-- DAY ONE                                                       -->
 <!-- ============================================================ -->
 
-<h2 class="dateline">Saturday 14 March — 06:12</h2>
+<h3 class="day">Day One — The Last Ordinary Day</h3>
+<div class="daydate">Monday 9 March</div>
+
+<h2 class="dateline">05:40</h2>
 <p class="source">Family laptop journal · Luke Smith · Howard Farm Cottages</p>
 
-<p>The recovery team opened the laptop on the kitchen table on 28 March. The screen was locked. The battery was at 11%. The first file in the documents folder was called <em>record.txt</em>, created at 06:12 on Saturday 14 March, and it began without preamble.</p>
+<p>The first file on the laptop is called <em>record.txt</em>. It was created at 05:40 on Monday 9 March, which is earlier than Luke Smith usually wrote, and it begins without preamble.</p>
 
 <blockquote class="extract">
-  <p>I've been awake since half three. Siobhan's still asleep. Mason's in his room — not asleep, I can hear him moving about. Ivy's on the sofa with the dog. I'm writing this on the laptop because I want a record that isn't a phone, in case the phones go down.</p>
+  <p>I've been awake since four. Siobhan's still asleep. Mason's in his room, not asleep, I can hear him moving about. Ivy's on the sofa with the dog. I'm writing this on the laptop because I want a record that isn't a phone, in case the phones go down.</p>
 
-  <p>I'm not going to pretend I didn't see this coming. I've read the books. I've watched the films. I know how this sounds. But the difference between me and the people who laugh at preppers is that I work for Openreach. I've been in enough rural properties, enough farms, enough dead zones, to understand how thin the thread is. One exchange goes down. One mast fails. One supply chain hiccups. You don't need the end of the world. You just need a bad fortnight.</p>
+  <p>Schools are shut. That was Friday. The kids are home until further notice. Siobhan's got them doing worksheets and Ivy's already bored and Mason's reading the same book about birds he's been reading for a month.</p>
+
+  <p>I'm going to work. I've got the letter from Openreach saying I'm a critical worker. Telecoms is on the list. I've got my ID and the letter in the van. The roads are quiet. I don't know what I'm expecting. I think I'm expecting a normal Monday.</p>
+
+  <p>I'm not an idiot. I've read the books. I've watched the films. I know how this sounds. But the difference between me and the people who laugh at preppers is that I work for Openreach. I've been in enough rural properties, enough farms, enough dead zones, to understand how thin the thread is. One exchange goes down. One mast fails. One supply chain hiccups. You don't need the end of the world. You just need a bad fortnight.</p>
 
   <p>We're better placed than most. That's not bragging, it's arithmetic. Fifty panels on the south roof and the garage, and the battery bank in the plant room will carry us for days without sun. The Starlink's on the gable end, clear sky, pulling 140 down and 20 up on a good day. The garden's fenced, the beds are producing, the water butts are full. The Openreach van is on the drive, charged, and I've set the inverter to vehicle-to-load so I can run the house off it if the batteries drop. The van's a rolling battery with a ladder on top. It's the most useful thing I own.</p>
 
-  <p>What we don't have is meat, long-life milk, flour, antibiotics, and information that isn't coming through a screen from people who don't know what they're looking at.</p>
+  <p>What we don't have is meat, long-life milk, flour, antibiotics, and information that isn't coming through a screen from people who don't know what they're looking at. I'm going to fix the food this week. I'll go to Morrisons after work, before the shelves are stripped. If they aren't already.</p>
 
-  <p>I'm going into Bude today. Morrisons, on Stucley Road, early, before the shelves are stripped — if they aren't already. Siobhan doesn't want me to go. She's right not to want it. But someone has to look at the town with their own eyes, and I'm the one with the van and the training and the stupid, stubborn belief that if you plan properly you can walk back through the door.</p>
+  <p>Siobhan doesn't want me to go to work. She says the cities are bad. She says why would you drive into a depot when you could stay at home. I said because it's my job and because the letter says I have to. She said the letter is from a company and the company doesn't know what's coming. She's not wrong. She's just not right about what to do about it.</p>
 
-  <p>Jamie's meeting me there. He thinks I'm mad. He's coming anyway. That's Jamie.</p>
-
-  <p>I've got the crowbar in the back. Siobhan doesn't know I've got the crowbar in the back. I've got the first aid kit, water, headtorch, and a list: tinned fish, tinned tomatoes, rice, pasta, flour, UHT milk, oil, salt, sugar, coffee, vitamins, paracetamol. Anything with a long date. I'm not going to be picky.</p>
+  <p>I've got the crowbar in the back of the van. Siobhan doesn't know I've got the crowbar in the back. I've got the first aid kit, water, headtorch, and a list. I'm not going to be picky.</p>
 
   <p>The sky's clear. The panels are already pulling. If the internet goes, that's when I'll know it's real.</p>
 
   <p class="sig">L.</p>
 </blockquote>
 
-<p>Twenty-two minutes after he wrote that, Luke Smith took a photograph. It is the earliest image recovered from the morning of 14 March.</p>
+<p>He left at 06:10. Siobhan heard the door, then the whine of the inverter, then the tyres on the lane. She lay still for a minute, she wrote later, and then she got up and made the children breakfast and pretended the world was normal.</p>
+
+<h2 class="dateline">06:04</h2>
+<p class="source">iPhone photograph · Luke Smith · kitchen, Howard Farm Cottages</p>
 
 <div class="photo">
   <h4>Photograph — Recovered</h4>
-  <p class="meta">iPhone 13 · Luke Smith · 14 March, 05:58 · IMG_4471.HEIC · 4,032 × 3,024 · no flash · slight motion blur</p>
+  <p class="meta">iPhone 13 · Luke Smith · 9 March, 06:04 · IMG_4311.HEIC · taken in the kitchen, low light</p>
 
-  <p>Taken from the kitchen doorway, looking out across the drive. The frame is almost dark. The Openreach van is centre-left, white, nose-out towards the lane, the ladder strapped to the roof rack. On the rear panel of the van a small green LED is glowing — the inverter, already live, already drawing. The drive surface is wet. There are no lights anywhere on the lane, and no lights in the windows of the farmhouse to the right. At the top right of the frame, just visible against the paling sky, is the pale oval of the Starlink dish on the gable end.</p>
+  <p>The kitchen television, photographed at an angle from the doorway. On the screen: a BBC News studio, the breakfast presenter in a dark jacket, a red ticker along the bottom. The ticker reads, in part: <em>SCHOOLS CLOSED UNTIL FURTHER NOTICE · CRITICAL WORKERS URGED TO CONTINUE · PM TO ADDRESS NATION TONIGHT</em>.</p>
 
-  <p>The gate to the vegetable garden is at the left edge of the image, closed. There is a single pair of boot prints in the gravel between the kitchen door and the van door. Nobody else is in the frame.</p>
+  <p>In the foreground, out of focus, the back of a wooden chair and a mug with a chipped rim. In the reflection on the television glass, the shape of a man in a high-vis vest.</p>
 
-  <p>The recovery team noted one detail. In the photograph the van is already turned around. It is not parked as a man parks at home. It is parked as a man parks when he expects to leave in a hurry.</p>
+  <p>The recovery team noted the date. This is the earliest photograph in the recovered material. It is a photograph of a television by a man on his way out to work.</p>
 </div>
 
-<p>He left at 06:20. Siobhan heard the door, then the whine of the inverter, then the tyres on the lane. She lay still for a minute, she wrote later, and then she got up and made the children breakfast and pretended the world was normal.</p>
-
-<!-- ============================================================ -->
-<!-- SCENE 2                                                       -->
-<!-- ============================================================ -->
-
-<h2 class="dateline">Saturday 14 March — 07:19</h2>
-<p class="source">iPhone photograph · Luke Smith · Morrisons car park, Stucley Road, Bude</p>
-
-<p>The van covered the mile and a half from Howard Lane to Stucley Road in under eight minutes. There was nothing on the road to slow it down. Luke parked at the back of the car park, near the trolley bay, and took a photograph before he got out.</p>
-
-<div class="photo">
-  <h4>Photograph — Recovered</h4>
-  <p class="meta">iPhone 13 · Luke Smith · 14 March, 07:19 · IMG_4473.HEIC · taken through the windscreen</p>
-
-  <p>The Morrisons car park, seen from the driver's seat. The dashboard fills the bottom of the frame; the clock on the display reads 07:19. Beyond the windscreen: a wet forecourt under a grey sky, roughly forty cars scattered across the bays, most of them parked badly. A blue Corsa at the far left has its driver's door open. A shopping trolley lies on its side near the entrance, one wheel still turning in the photograph — the only sign of movement in the entire image.</p>
-
-  <p>The storefront is lit. The automatic doors are open. In the middle distance, perhaps thirty metres from the camera, a single figure in a Morrisons uniform stands near the entrance, facing away from the car park, quite still. The figure's feet are together. Its head is tilted very slightly to one side.</p>
-
-  <p>The rest of the car park is empty of people. There are no staff on the door. There is no one pushing a trolley. In the four seconds between this photograph and the video that followed, nothing about the figure changed.</p>
-</div>
-
-<p>Jamie Sier was already there. His car was parked two bays over, and his iPhone was already recording when Luke crossed the tarmac towards him.</p>
-
-<h2 class="dateline">Saturday 14 March — 07:22</h2>
-<p class="source">iPhone video · Jamie Sier · Morrisons car park · 3m 08s · transcribed excerpts</p>
+<h2 class="dateline">06:20</h2>
+<p class="source">iPhone voice note · Luke Smith · in the van, Howard Lane</p>
 
 <div class="transcript">
-  <p class="stage">The video begins in landscape, held at chest height. Jamie Sier is in frame: a man in his forties in a dark fleece. Behind him, the car park and the lit storefront.</p>
+  <p>“Right. In the van. Heading down Howard Lane. No traffic on the lane. That's — that's not normal for a Monday. Usually there's someone walking a dog. Nothing.</p>
 
-  <p><span class="spk">JAMIE:</span> “Luke. Luke, mate. I'm here. Back of the car park, near the trolley bay. I can see the store. The doors are open. The lights are on. There's nobody on the door. That's not right. There's always somebody on the door.”</p>
+  <p>“I'm taking the back route. Down the lane, left at the bottom, through the industrial estate, then along the A3073. The depot's on the other side of town. I'll be there by half six.</p>
 
-  <p class="stage">He pans right. The uniformed figure is still there, still facing away.</p>
+  <p>“The sky's clear, the panels are pulling, the Starlink's up. I keep checking the signal bars on my phone out of habit, like it means something. It doesn't mean anything.</p>
 
-  <p><span class="spk">JAMIE:</span> “There's someone. But they're not moving. They're just standing. Luke, where are you?”</p>
+  <p>“Approaching the industrial estate now. There's a car parked across the road. No one in it. I'm going around it. Not stopping.”</p>
+</div>
 
-  <p class="stage">The camera lowers. An engine. The white van moves across the frame.</p>
+<h2 class="dateline">06:52</h2>
+<p class="source">Compiler's narrative · Openreach depot, Bude</p>
 
-  <p><span class="spk">LUKE, off-camera from the van window:</span> “Don't get out. Don't get out yet. Look at the figure.”</p>
+<p>The depot was quiet. Half the fleet was out. The other half was parked in rows, and the men and women standing around the kettle in the mess room were talking in the low, careful voices people use when they do not want to say what they are thinking.</p>
 
-  <p class="stage">The camera pans back. The figure has turned. Its head is tilted. Its arms are not hanging naturally. It is moving towards the camera, slowly, with a gait that is neither a walk nor a run.</p>
+<p>Jamie Sier was there. He had been there since six. He and Luke had worked together for eleven years. Jamie had a wife, Alice, and a son, Toby, and a house on the western edge of Stratton with a garden he did not use for vegetables.</p>
 
-  <p><span class="spk">JAMIE:</span> “What the fuck is that. What is that.”</p>
+<p>What they talked about that morning was the cities. London was locked down. Manchester was locked down. Bristol was locked down. The hospitals in the cities were reporting that the illness was not behaving like an illness. The government was asking people to remain calm. A journalist on the radio had used the word <em>zombie</em> and been corrected.</p>
 
-  <p><span class="spk">LUKE:</span> “Get in the van. Get in the van now.”</p>
+<p>“They won't say it,” Jamie said. “They're all dancing round it. It's like they think if they say it, it'll be true.”</p>
 
-  <p class="stage">The video ends mid-step. The last frame shows the figure's face, close enough now to see that the eyes are open, the mouth is open, and nothing about the expression is human.</p>
+<p>“It's already true,” Luke said. “They just haven't found a way to say it yet.”</p>
+
+<p>They took a job. A line fault at a farm near Widemouth. They drove out in separate vans. The job was ordinary. A wet joint. A bad crimp. The kind of work Luke had been doing since he was nineteen.</p>
+
+<h2 class="dateline">13:00</h2>
+<p class="source">Compiler's narrative · Openreach depot, Bude</p>
+
+<p>At one o'clock the supervisor came out to the yard with a face that nobody liked and told them to be back by three. The Prime Minister was addressing the nation at three. The depot was closing at half past.</p>
+
+<p>Luke and Jamie got back at two forty. They stood in the mess room with the others and watched the television.</p>
+
+<h2 class="dateline">15:00</h2>
+<p class="source">Broadcast transcript · BBC One · the Prime Minister's statement</p>
+
+<div class="transcript">
+  <p class="stage">The broadcast is a recorded statement. The Prime Minister is seated at a desk in Downing Street. The lighting is flat. The auto-cue is visible in the reflection of the desk.</p>
+
+  <p>“Good afternoon. I am speaking to you tonight from Downing Street to confirm what many of you will already have heard.</p>
+
+  <p>“The illness that has affected our cities in recent weeks is not, in the ordinary sense, an illness. It does not always respect the boundary between life and death. Those who have died of it may not remain at rest. We are now able to confirm this on the basis of the evidence gathered by our medical services.</p>
+
+  <p>“This is not a situation that any of us anticipated. It is not a situation we can resolve quickly. We are asking you, from tonight, to stay at home. Do not travel unless it is essential. Do not gather in groups. Do not approach anyone who appears unwell. Do not attempt to move the deceased.</p>
+
+  <p>“Critical workers should continue to attend their duties. The armed forces are being deployed to support the police and the health service. We will get through this. We will get through it together.”</p>
+
+  <p class="stage">The statement ends. The newsreader returns. She looks down at her desk, then up at the camera.</p>
+
+  <p><span class="spk">NEWSREADER:</span> “The Prime Minister did not use the word that has been used in some of the papers this morning. When asked directly at the briefing, he said — and I quote — ‘we should be careful with language at a time like this.’”</p>
+
+  <p class="stage">The recording ends.</p>
 </div>
 
 <div class="compiler">
-  <h3>Compiler's Note — The First Hour</h3>
+  <h3>Compiler's Note — The Word</h3>
 
-  <p>The first recorded contact in the Bude area was not a bite. It was a failure of ordinary behaviour.</p>
+  <p>For the first three days of the emergency, the broadcasters did not use the word <em>zombie</em>. They used <em>the affected</em>. They used <em>the deceased</em>. They used <em>those who have not remained at rest</em>. On Monday evening a regional news anchor said <em>zombie</em> and was corrected on air by the studio. By Tuesday the word was being used openly. By Thursday there was no one left on air to use it.</p>
 
-  <p>People stopped doing the things people do. They stood. They turned. They moved towards sound. The car park recording is the earliest moving image we have of what the survivors came to call the quiet ones. The figure in the uniform was later identified from staff rotas as a night-shift replenishment worker, thirty-four years old, no known medical conditions, on shift when the store opened. By the time Jamie Sier's video was filmed, the store had been open for forty minutes and nobody had come out of it.</p>
-
-  <p>We have four separate recordings from the Morrisons site on 14 March. They agree on the following: the quiet ones do not run, they do not speak, they do not stop when shouted at, and they move towards noise. The store alarm went off at some point between 07:20 and 07:30. Nobody has established who pulled it. The most likely explanation is that nobody pulled it at all. From 07:30 onwards, the car park was a magnet.</p>
+  <p>The Poughill archive has nine broadcasts from this period. We have kept all of them. They are the only record of how the language changed.</p>
 </div>
 
-<!-- ============================================================ -->
-<!-- SCENE 3                                                       -->
-<!-- ============================================================ -->
+<h2 class="dateline">15:40</h2>
+<p class="source">Compiler's narrative · Morrisons, Stucley Road, Bude</p>
 
-<h2 class="dateline">Saturday 14 March — 07:31</h2>
-<p class="source">iPhone video · Luke Smith · interior, Morrisons, Bude · 4m 17s · transcribed excerpts</p>
+<p>Luke Smith did not go home. He drove to Morrisons.</p>
 
-<p>They went in through the front doors. The store was lit, the fridges were humming, and the tannoy was still playing a recorded message about the bakery.</p>
+<p>The car park was full. Not the ordinary full of a Saturday morning — the full of a place people have come to in the wrong mood. Cars were parked on the yellow lines. A man was arguing with a woman about a trolley. The automatic doors were open and there was a queue at the tills that ran back into the aisles.</p>
 
-<div class="transcript">
-  <p class="stage">The video is dark at first. The phone torch is on. Shelves. Aisle four. Tinned vegetables. Luke is breathing hard. Jamie is behind him, holding a trolley.</p>
-
-  <p><span class="spk">LUKE:</span> “We've got maybe ten minutes. The noise from the car park is bringing them. You hear that? That clicking. Listen to the tins.”</p>
-
-  <p><span class="spk">JAMIE:</span> “I hear it.”</p>
-
-  <p><span class="spk">LUKE:</span> “Stay on this aisle. Fill the trolley. Don't look at the ends. Don't go towards the voices. If one comes, you push the trolley into it and you run. You don't try to be a hero. You run.”</p>
-
-  <p class="stage">The camera swings. At the end of the aisle, a figure stands in the doorway. It is not moving. The torchlight catches its face. A woman, perhaps fifty, in a coat. Her head is down. Then it comes up.</p>
-
-  <p><span class="spk">JAMIE:</span> “Luke—”</p>
-
-  <p><span class="spk">LUKE:</span> “Keep filling. Keep filling. She's not fast. She's not fast yet.”</p>
-
-  <p class="stage">The figure begins to move. Not a run. A lurch. The sound of her shoes on the floor is uneven. The camera shakes. Luke puts a four-pack of tinned tomatoes into the trolley and pushes it towards the far end of the aisle. The figure follows. The video cuts.</p>
-
-  <p class="stage">Second segment, forty seconds later. Luke films himself, face close to camera, in a stockroom. Shelves of catering-size tins. A fire door.</p>
-
-  <p><span class="spk">LUKE:</span> “We're in the back. Jamie's loading the van through the loading bay. I'm getting dry goods. Flour, rice, whatever's on the pallets. The store's not safe. There's at least six of them on the shop floor. They're not fast but they don't stop. They don't stop, Jamie.”</p>
-
-  <p><span class="spk">JAMIE, off-camera:</span> “Luke. Luke, the van's open. Someone's in the van.”</p>
-
-  <p class="stage">The video ends.</p>
-</div>
-
-<p>There is one photograph from inside the store. It was taken three minutes after the video stopped, and it is the only image in the recovered material that shows a quiet one close up.</p>
+<p>He took a photograph before he went in.</p>
 
 <div class="photo">
   <h4>Photograph — Recovered</h4>
-  <p class="meta">iPhone 13 · Luke Smith · 14 March, 07:34 · IMG_4479.HEIC · phone torch · heavy blur</p>
+  <p class="meta">iPhone 13 · Luke Smith · 9 March, 15:41 · IMG_4318.HEIC · Morrisons car park, from the driver's seat</p>
 
-  <p>A supermarket aisle, lit only by the phone torch. In the foreground, the wire basket of a trolley, half full: tinned tomatoes, chickpeas, a bag of rice. On the floor, dead centre of the frame, lies a single black shoe. Not a pair. One shoe, on its side, the laces still tied.</p>
+  <p>The Morrisons car park seen through the windscreen. The dashboard clock reads 15:41. The forecourt is crowded with cars parked at angles. A trolley lies on its side near the entrance. Two people in the middle distance are carrying shopping bags and moving quickly. A third is standing beside a car with the boot open, apparently doing nothing.</p>
 
-  <p>At the far end of the aisle, perhaps eight metres away, a figure in a dark coat is caught mid-turn. The head is up. The torchlight catches the left side of the face and the open mouth. The rest of the figure is blurred and the eye cannot hold on it.</p>
+  <p>The storefront is lit. The automatic doors are open. In the queue at the tills, visible through the glass, is a line of people stretching back into the aisles and out of the frame.</p>
 
-  <p>The recovery team enlarged this image. The figure's right arm is raised in front of the body. The hand is open. There is nothing in it. The aisle behind the figure is empty. The aisle in front of the figure — the aisle the camera is standing in — is not.</p>
+  <p>In the bottom right of the frame, the van's dashboard shows a low-battery warning light. Luke Smith had not yet charged the van that day. He would charge it that night, and every night afterwards.</p>
 </div>
 
-<!-- ============================================================ -->
-<!-- SCENE 4                                                       -->
-<!-- ============================================================ -->
-
-<h2 class="dateline">Saturday 14 March — 08:04</h2>
-<p class="source">iPhone voice note · Jamie Sier · Stucley Road · 2m 51s · transcribed</p>
-
-<div class="transcript">
-  <p>“Okay. Okay. We're in the van. We're moving. Stucley Road. Luke's driving. I'm recording because I don't want to forget this and I don't want to be the only one who remembers it wrong.</p>
-
-  <p>“There was a man in the van. Not our van. The van next to ours. A blue Corsa. He was in the driver's seat. Hands on the wheel. Head against the window. I thought he was asleep. I knocked on the glass. He turned his head. His eyes were wrong. Flat. Like a fish. He opened his mouth and there was no sound and then he pressed his face against the glass and he didn't stop pressing.</p>
-
-  <p>“Luke pulled me away. We got the trolley in. We got out. The car park was worse when we left. There were more of them. They were coming from the town direction, from the canal, from the beach road. Walking towards the noise. The noise was the alarm.</p>
-
-  <p>“We're going back the back way. Luke says not to go through town. He says the roads are a trap. He says we go up the lane and we don't stop for anyone.</p>
-
-  <p>“I've got a trolley full of tinned food and a bag of flour and a packet of coffee and I don't know what any of it means. I've got a wife and a son in Stratton. I'm going home. I'm going home and I'm locking the door.”</p>
-</div>
+<h2 class="dateline">16:20</h2>
+<p class="source">iPhone photograph · Luke Smith · interior, Morrisons, Bude</p>
 
 <div class="photo">
   <h4>Photograph — Recovered</h4>
-  <p class="meta">iPhone SE · Jamie Sier · 14 March, 08:11 · IMG_2093.HEIC · taken at close range through a car window</p>
+  <p class="meta">iPhone 13 · Luke Smith · 9 March, 16:20 · IMG_4321.HEIC · aisle four, tinned goods</p>
 
-  <p>The driver's window of a blue Corsa, shot from perhaps a metre and a half away. A man's face is pressed flat against the glass, the nose and cheek distorted by the pressure, the mouth open, the lips wet against the window. Both hands are on the steering wheel, quite correctly placed, at ten and two. The interior of the car is tidy. There is a travel mug in the cup holder and a hi-vis vest folded on the passenger seat.</p>
+  <p>A supermarket aisle, photographed from standing height. The shelves are not empty. They are worse than empty. They are roughly half full, and the gaps are in the places where the long-life goods should be. Tinned fish: two tins left, both of them sardines. Tinned tomatoes: one shelf cleared entirely, the next shelf with a scatter of dented tins. Rice: three bags. Pasta: a single bag of fusilli.</p>
 
-  <p>The eyes are open. The recovery team spent some time on the eyes. In the photograph they are looking past the camera, not at it, and there is nothing behind them at all.</p>
+  <p>In the middle distance, a woman in a grey coat is standing very still in front of the flour shelf. There is no flour on the flour shelf. She is not reaching for anything. She is just standing there.</p>
 
-  <p>Jamie Sier took this photograph after Luke Smith had told him to get back in the van. He has not explained why. The most likely answer is that he was frightened, and people photograph what frightens them.</p>
+  <p>The recovery team noted the woman. She is in the frame for only this one photograph. We do not know who she was.</p>
 </div>
 
-<!-- ============================================================ -->
-<!-- SCENE 5                                                       -->
-<!-- ============================================================ -->
+<h2 class="dateline">17:10</h2>
+<p class="source">Compiler's narrative · Morrisons, Stucley Road, Bude</p>
 
-<h2 class="dateline">Saturday 14 March — 09:15</h2>
+<p>Luke Smith did not get everything on his list. He got flour, salt, oil, UHT milk, rice, two catering-size tins of chickpeas, a bag of onions, a box of vitamin tablets, and a strip of paracetamol. He got the last bag of flour on the shelf. He got into a short argument with a man about it and did not push it, because the man had a child with him.</p>
+
+<p>He queued for forty minutes. He paid with his card. The card worked.</p>
+
+<p>He photographed the back of the van before he closed it.</p>
+
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone 13 · Luke Smith · 9 March, 17:48 · IMG_4327.HEIC · Morrisons car park, rear of the van</p>
+
+  <p>The back of the Openreach van, doors open, loaded with shopping. There are three carrier bags on the right, a large brown paper bag in the middle, and a plastic crate of tins on the left. The van's interior is clean and organised. The ladder is strapped to the roof rack above.</p>
+
+  <p>In the background, the car park is emptying. The sky is going dark. A single car is still parked on the yellow lines with its hazard lights on.</p>
+
+  <p>The recovery team noted that the shopping is not panic shopping. It is a list. A man had made a list, and gone to the shop, and got what was on the list. It is the last ordinary photograph of the week.</p>
+</div>
+
+<h2 class="dateline">18:30</h2>
 <p class="source">Family laptop journal · Siobhan Smith</p>
 
 <blockquote class="extract">
-  <p>Luke is back. He's in the shower. Jamie's gone up the lane to his own house. The van is on the drive and the back is full — tinned fish, tomatoes, rice, pasta, flour, oil, UHT milk, coffee, paracetamol, two catering-size tins of chickpeas, a box of vitamins, a bag of onions that were going soft but were still edible.</p>
+  <p>Luke's home. He's in the shower. The van's on the drive and the back is full — tinned fish, tomatoes, rice, pasta, flour, oil, UHT milk, coffee, paracetamol, two catering-size tins of chickpeas, a box of vitamins, a bag of onions that were going soft but were still edible.</p>
 
   <p>He's not talking much. He's shaking. Not badly. But I can see it in his hands when he puts the kettle down.</p>
 
@@ -496,138 +535,319 @@ Jamie Sier, 44. Openreach colleague and friend of Luke. Lives on the western edg
   <p class="sig">S.</p>
 </blockquote>
 
-<p>While she wrote that, the recovery team found the last ordinary photograph on Siobhan Smith's phone. It is dated the previous August, and it is not part of the outbreak at all. We include it because it is the same view as the final transmitted image, taken from the same window, five months earlier.</p>
+<div class="pagebreak"></div>
+
+<!-- ============================================================ -->
+<!-- DAY TWO                                                       -->
+<!-- ============================================================ -->
+
+<h3 class="day">Day Two — The Stay-at-Home</h3>
+<div class="daydate">Tuesday 10 March</div>
+
+<h2 class="dateline">08:00</h2>
+<p class="source">Family laptop journal · Siobhan Smith</p>
+
+<blockquote class="extract">
+  <p>Day two. Everyone is still alive. I'm going to keep writing that sentence at the end of each entry until it stops being true, and then I'm going to keep writing it anyway.</p>
+
+  <p>The stay-at-home is real this morning. There are police cars at the bottom of the lane. Not many. One. It went past at seven and came back at half past. Luke says they're patrolling the town, not the villages. He says the villages will be left to themselves.</p>
+
+  <p>The kids are home. Mason has done his worksheet and is reading. Ivy has done half her worksheet and is on the trampoline. The dog is asleep in the hall. It all looks so normal that I keep forgetting, and then I remember, and I have to put something down.</p>
+
+  <p>Amanda came over this morning. She's frightened. She's trying not to be, but she is. Josh is at the farmhouse with Teddy and Bri and he's checking the fence too. Amanda says the school's closed until further notice, which we knew. She says the word “zombie” was used on the radio this morning. She said it in a low voice, like it was a swear word.</p>
+
+  <p>Luke has been in the plant room all morning. He's checking the batteries. He's checking the inverter. He's checked the water butts and he's not happy. He says the water is the thing. The power is fine — the panels and the batteries will keep the lights on and the fridge cold for days, weeks if the sun behaves. But the water is the thing. The mains water needs power and people and a treatment works. If the power goes, the water goes. And we have eleven people and a dog and a garden that needs watering.</p>
+
+  <p>He's filling everything. The paddling pool. The bins. The old water butts at the back of the garage. He's got the siphon out. He says he'll do a proper inventory tonight.</p>
+
+  <p>I said: “What about the garden?”</p>
+
+  <p>He said: “The garden's fine. The garden's the best thing we've got. But a garden needs water too.”</p>
+
+  <p class="sig">S.</p>
+</blockquote>
+
+<h2 class="dateline">11:30</h2>
+<p class="source">iPhone photograph · Siobhan Smith · back garden, Howard Farm Cottages</p>
 
 <div class="photo">
   <h4>Photograph — Recovered</h4>
-  <p class="meta">iPhone 11 · Siobhan Smith · 17 August, 14:22 · IMG_8842.HEIC · colour, bright sunlight</p>
+  <p class="meta">iPhone 11 · Siobhan Smith · 10 March, 11:30 · IMG_8912.HEIC · back garden, bright morning</p>
 
-  <p>The back garden, in summer. The trampoline is centre-frame with Mason and Ivy on it, both airborne, both laughing, Ivy's hair in the air above her head. Behind them the raised beds are full: chard, courgettes, the tomato plants in the polytunnel visible through its plastic. The fence runs along the back of the frame, and beyond the fence the field, and beyond the field the sky, which is blue and has three small clouds in it.</p>
+  <p>The back garden of the Smiths' house, seen from the kitchen doorway. The trampoline is centre-frame, empty, with a pair of trainers underneath it. Ivy's coat is over the back of a garden chair. The raised beds are in the right of the frame, producing: kale, chard, the last of the leeks. The polytunnel is behind them, plastic misted with condensation.</p>
 
-  <p>On the kitchen sill in the foreground, out of focus, is a mug with a chipped rim.</p>
+  <p>The fence runs along the back of the frame. Beyond the fence is the field. The field is empty and green and ordinary, and the sky above it is pale and clear.</p>
 
-  <p>The recovery team noted the date and did not comment on it. There is nothing in this photograph that a reasonable person would call sinister. It is simply the last photograph on the device that shows the same fence, the same trampoline, and the same field, before the figures came to stand in the field.</p>
+  <p>There is nobody in the photograph. The recovery team noted this. It is an ordinary photograph of an ordinary garden on an ordinary morning. It is the last photograph of the field before the field had anything in it.</p>
 </div>
 
-<!-- ============================================================ -->
-<!-- SCENE 6                                                       -->
-<!-- ============================================================ -->
+<h2 class="dateline">14:00</h2>
+<p class="source">Family laptop journal · Mason Smith, 11 · spelling as written</p>
 
-<h2 class="dateline">Saturday 14 March — 11:47</h2>
-<p class="source">Broken iPhone · Fiona Trewin, cottage 14 · voice note · 4m 02s · transcribed</p>
+<blockquote class="extract">
+  <p>dad said we should all keep a record so i am keeping one.</p>
 
-<p>Not everyone at Howard Farm Cottages was on the farm that morning. Fiona Trewin, who lived at number 14, next door to the Smiths, had driven into Bude for a prescription. Her phone was found on 19 March, face down in the grass on the A3073 verge near Binhamy Road. The screen was cracked across the glass. The recording was intact.</p>
+  <p>i dont talk much so this is better for me.</p>
+
+  <p>today i did the fence with dad. the fence is ok. the gate is ok. the water is ok. i counted the water butts. there are seven. dad says seven is not enough. he says we will get more.</p>
+
+  <p>i looked at the field. the field was empty. i like the field when it is empty.</p>
+
+  <p>things i have noticed:</p>
+
+  <p>1. the dog keeps looking at the lane.<br>
+  2. ivy is scared but she is not saying it.<br>
+  3. dad is not scared. he is busy.<br>
+  4. mum is scared but she is busy too.<br>
+  5. the internet is still working. dad says it will not work for long.</p>
+
+  <p>dad says we are the lucky ones. i dont know if i believe him but i am writing it down.</p>
+
+  <p class="sig">m.</p>
+</blockquote>
+
+<h2 class="dateline">16:00</h2>
+<p class="source">iPhone video · Siobhan Smith · the Smiths' kitchen · 6m 12s · transcribed excerpts</p>
 
 <div class="transcript">
-  <p>“I'm recording this because I don't know what else to do. My name is Fiona. I live at Howard Farm Cottages. I'm at the side of the road. I've left my car. I've left my car because the road is blocked. There are cars across the road. There are people in the cars. Not people. I don't know what they are.</p>
+  <p class="stage">The phone is propped on a fruit bowl. Present: Luke Smith, Siobhan Smith, Jamie Sier. Alice Sier is on the phone, on speaker. The kettle is on.</p>
 
-  <p>“I went to Bude to get my prescription. Blood pressure tablets. I ran out yesterday and I thought it would be fine, I thought the pharmacy would be open. The pharmacy was not open. The door was locked. There was a woman inside, behind the counter, and she was — she was hitting the glass. With her hands. Over and over. She didn't stop when I shouted. She didn't stop when I held up my prescription. She just kept hitting the glass.</p>
+  <p><span class="spk">LUKE:</span> “Right. This is the plan. The power's fine. The panels are pulling, the batteries are at ninety-four per cent, the van's charged and it's set to run the house if we need it. That's the good news.”</p>
 
-  <p>“I went to the Co-op. There was a man in there. He was on the floor. He was eating something. I don't want to say what. I left. I got back in my car and I drove up the A3073 and there was a woman in the road. Standing in the middle of the road. I stopped. I shouldn't have stopped. She came to the window and she looked at me and her face was — grey. Her mouth was grey. She didn't say anything. She just looked. And then she tried to open the door.</p>
+  <p><span class="spk">JAMIE:</span> “And the bad news?”</p>
 
-  <p>“I reversed. I hit something. I don't know what I hit. I got out and I ran. I'm at the side of the road now. I can see the Morrisons car park. There are people in the car park. They're walking in circles. They're not talking. They're just walking.</p>
+  <p><span class="spk">LUKE:</span> “The water. The mains water needs power and people and a treatment works. If the power goes, the water goes. Probably within a day. So we fill everything we can and we stop using the mains for anything but drinking.”</p>
 
-  <p>“I'm going to try to get back to the cottages. I'm going to walk. It's not far. I know the lane. I know the fields. If anyone finds this, tell my daughter I'm sorry. Tell her I tried to get my tablets. Tell her I'm sorry.</p>
+  <p><span class="spk">SIOBHAN:</span> “How much water do we have?”</p>
 
-  <p>“I can hear them behind me. They're not running. They don't need to run. They just keep coming.”</p>
+  <p><span class="spk">LUKE:</span> “Enough for about ten days if we're careful. Maybe fourteen. The butts are full. The paddling pool's full. I've filled the bins and the old tanks at the back of the garage. I'm going to get more containers tomorrow if the shops are open.”</p>
+
+  <p><span class="spk">ALICE, on the phone:</span> “What about the garden?”</p>
+
+  <p><span class="spk">LUKE:</span> “The garden's fine. The garden's the best thing we've got. But a garden needs water too. So we water from the butts and we ration. That's what we do.”</p>
+
+  <p><span class="spk">JAMIE:</span> “And the news?”</p>
+
+  <p><span class="spk">LUKE:</span> “The news is going to go. Not the satellites — the ground stations. The exchanges. The power. A few more days and the packets will stop. When the packets stop, I've got the drives. That's it. That's the library.”</p>
+
+  <p><span class="spk">SIOBHAN:</span> “So we're on our own.”</p>
+
+  <p><span class="spk">LUKE:</span> “We're not on our own. We're with each other. That's not the same thing as being on our own, but it's not the same thing as having the whole world on speed dial either. I need everyone to understand the difference.”</p>
+
+  <p class="stage">Pause. The kettle clicks off.</p>
+
+  <p><span class="spk">JAMIE:</span> “I want to go and look.”</p>
+
+  <p><span class="spk">LUKE:</span> “Look at what?”</p>
+
+  <p><span class="spk">JAMIE:</span> “Down the lane. To the bottom, to the crossroads. I want to see what's on the road. I want to know if it's a trickle or a flood. Because if it's a trickle we can manage it. If it's a flood we've got about three days before this farm is surrounded.”</p>
+
+  <p><span class="spk">LUKE:</span> “Not today. Not until the broadcast. We wait until we know what the government is going to do next.”</p>
+
+  <p><span class="spk">JAMIE:</span> “And if the government doesn't do anything next?”</p>
+
+  <p><span class="spk">LUKE:</span> “Then we'll know that too.”</p>
+
+  <p class="stage">The recording continues for another two minutes. It is mostly practical: the rationing, the water, the children, the dog. Then it ends.</p>
 </div>
 
-<p>There is one photograph on the broken phone from that morning, taken two minutes after the voice note began.</p>
+<div class="pagebreak"></div>
+
+<!-- ============================================================ -->
+<!-- DAY THREE                                                     -->
+<!-- ============================================================ -->
+
+<h3 class="day">Day Three — The Grid Begins to Fail</h3>
+<div class="daydate">Wednesday 11 March</div>
+
+<h2 class="dateline">09:00</h2>
+<p class="source">Compiler's narrative · Howard Farm Cottages</p>
+
+<p>On Wednesday morning the power went off at nine and came back at half past ten. It went off again at noon and came back at two. It went off again at four and did not come back until the evening. The pattern was the same across north Cornwall. The news called them rolling blackouts. The news said they were a precaution. The news said the grid was being managed.</p>
+
+<p>Luke Smith did not believe the news. He wrote in his journal that a grid is not managed, it is operated, and an operator who is telling you it is a precaution is an operator who is frightened.</p>
+
+<p>At ten past ten, while the power was off, he took a photograph of the battery bank in the plant room.</p>
 
 <div class="photo">
   <h4>Photograph — Recovered</h4>
-  <p class="meta">iPhone 8 · Fiona Trewin · 14 March, 11:49 · IMG_1120.JPG · screen cracked, image intact</p>
+  <p class="meta">iPhone 13 · Luke Smith · 11 March, 10:12 · IMG_4339.HEIC · plant room, phone torch</p>
 
-  <p>The A3073, looking uphill towards Stratton. The road is blocked by four cars arranged across it at odd angles — one of them a silver hatchback with the driver's door open and the hazard lights on. Beyond the cars, the hedge. In the middle distance, standing in the centre of the road and facing the camera, is a woman in a grey coat.</p>
+  <p>A wall of battery storage in a small white plant room. The cells are stacked in two racks, each rack about the height of a man's chest. A small display panel in the middle of the wall shows, in green digits: <strong>94%</strong>.</p>
 
-  <p>The woman is perhaps fifteen metres away. Her arms are down at her sides. Her head is level. The face is not clear enough to make out features, but it is clear enough to make out that the colour is wrong — a flat, dusty grey, uniform from the forehead to the chin.</p>
+  <p>Below the display is a row of switches, all of them up. Above the racks, a conduit runs to the ceiling and through the wall towards the garage array. On the floor, a clipboard with a pencil on a string.</p>
 
-  <p>The recovery team recovered no further images from this phone. The next event on the device is a call to a number saved only as <em>Kate</em>, placed at 11:53 and lasting four seconds, which connected and ended.</p>
+  <p>The recovery team noted the date and the percentage. The batteries were at 94% on 11 March. When the survey team arrived five years later, they were at 0% and the cells were dead.</p>
 </div>
 
+<h2 class="dateline">11:00</h2>
+<p class="source">Family laptop journal · Siobhan Smith</p>
+
+<blockquote class="extract">
+  <p>The power's gone off twice already. The water pressure dropped at half nine. Luke says the water will go next. He's been in the garden all morning filling things. The paddling pool is full. The bins are full. There are containers in the bathroom, the kitchen, the hallway. It looks like we're moving house.</p>
+
+  <p>Fiona came over at ten. She's frightened. She's got no tablets left and the pharmacy in Bude is shut. She says she saw the news last night and the newsreader was crying. She says she's never seen a newsreader cry. Luke gave her a cup of tea and told her we'd look after her. She said she didn't want looking after, she wanted her tablets. Then she cried. Then she had another cup of tea.</p>
+
+  <p>Amanda and Josh came over at half ten with Teddy and Bri. Amanda and Luke had a row in the kitchen. Not a shouting row. A quiet row. Amanda wants to go north, to Mum's cousin in Devon. Luke says the roads are a trap. Amanda says the farm is a trap. Luke says the farm has a fence and a garden and a battery bank and the roads have none of those things. Amanda said: “You always have an answer.” Luke said: “I've had a week to think about it.”</p>
+
+  <p>They didn't resolve it. They never do. They just stop talking and put the kettle on.</p>
+
+  <p>The kids are in the garden. Ivy is on the trampoline. Mason is at the fence, looking at the field. Teddy and Bri are running around the lawn. It all looks so normal. I keep forgetting, and then I remember.</p>
+
+  <p>The Starlink is still up. It dropped out for ten minutes this morning and came back. Luke says that's the grid, not the satellite. He says the satellite will keep working as long as the dish has power, but the ground stations won't. He says we should download everything we need now.</p>
+
+  <p>I've downloaded the maps. I've downloaded the medical book. I've downloaded all the photos we've ever taken. I don't know why I did the photos. I'm glad I did.</p>
+
+  <p class="sig">S.</p>
+</blockquote>
+
+<h2 class="dateline">16:00</h2>
+<p class="source">iPhone photograph · Mason Smith · back garden fence, looking east</p>
+
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone 11 · attributed to Mason Smith · 11 March, 16:00 · IMG_8917.HEIC · back garden fence, zoomed</p>
+
+  <p>The field beyond the back fence, photographed from the garden, looking east towards the Neet valley. The light is flat and grey. The field is winter rough: wet grass, a line of rushes, the hedge at the far edge.</p>
+
+  <p>The field is empty. The hedge is dark. The sky is pale.</p>
+
+  <p>The recovery team counted the figures in the frame. There are none. This is the last photograph of the field before the figures came. We include it because of what comes after.</p>
+</div>
+
+<div class="pagebreak"></div>
+
 <!-- ============================================================ -->
-<!-- SCENE 7                                                       -->
+<!-- DAY FOUR                                                      -->
 <!-- ============================================================ -->
 
-<h2 class="dateline">Saturday 14 March — afternoon</h2>
-<p class="source">Unattributed recordings · Morrisons car park and the Budehaven area</p>
+<h3 class="day">Day Four — The Last Broadcast</h3>
+<div class="daydate">Thursday 12 March</div>
 
-<p>In the afternoon the town produced two more documents. The first was recovered from a phone left in a shopping trolley in the Morrisons car park.</p>
+<h2 class="dateline">05:30</h2>
+<p class="source">Compiler's narrative · Howard Farm Cottages</p>
+
+<p>The power went off at twenty past four and did not come back on. The water pressure died at five. By half past five the village of Stratton was dark and dry and silent.</p>
+
+<p>Luke Smith was awake. He had been awake since three. He went out to the plant room and checked the batteries. He checked the inverter. He checked the van. He wrote in his journal at six.</p>
+
+<blockquote class="extract">
+  <p>The grid is gone. Not rolling. Gone. I've checked the meter, I've checked the inverter, I've checked the van. The house is running on the batteries. The batteries are at 91%. The panels are pulling. The sun is coming up. We're fine for power. We're fine for days.</p>
+
+  <p>The water is gone. The pressure died at five. The taps run for a minute and then nothing. The water butts are full. The paddling pool is full. The bins are full. We've got about ten days if we're careful. Maybe fourteen. After that we need a plan.</p>
+
+  <p>The Starlink is still up. It dropped out twice in the night and came back both times. The news is still on. The news is still coming from somewhere. I don't know where. I don't know how long.</p>
+
+  <p>I've been thinking about the man in the shop. The man with the child who wanted the flour. I wonder if he got home. I wonder if he's got a garden.</p>
+
+  <p>Siobhan is awake. She's in the kitchen. She's making tea on the gas hob and she's not saying anything. I know what she's thinking. She's thinking: this is the day it stops being normal. She's right.</p>
+
+  <p class="sig">L.</p>
+</blockquote>
+
+<h2 class="dateline">11:00</h2>
+<p class="source">Broadcast transcript · BBC One · the final emergency broadcast</p>
 
 <div class="transcript">
-  <p class="stage">The recording begins with heavy breathing. A man's voice, whispering.</p>
+  <p class="stage">The broadcast is a recorded statement. The Prime Minister is seated at the same desk in Downing Street. The lighting is worse than before. The auto-cue is not visible. The Prime Minister is reading from a sheet of paper.</p>
 
-  <p>“—they're not dead. They're not dead. I checked. I checked the one by the trolley bay. He's warm. He's warm and he's breathing and he's not dead. But he's not — he's not in there. His eyes are open and he's looking at me and he's not in there.</p>
+  <p>“Good morning. I am speaking to you from Downing Street.</p>
 
-  <p>“I'm going to run for the canal. I can swim. I can swim to the lock and I can get out on the other side. I'm going to run and I'm not going to stop. If anyone hears this, don't come to the supermarket. Don't come to the town. Stay where you are. Stay where you are and lock the door.</p>
+  <p>“The situation in our cities has deteriorated beyond what we had hoped. We can no longer guarantee the safety of those who remain in urban areas. We are asking people to stay at home and to defend their homes. We are asking people to look after their neighbours. We are asking people not to travel.</p>
 
-  <p>“Oh God. Oh God, there's one at the window. It's not running. It's just — it's just looking. It's looking at me and it's smiling. It's not a smile. It's not a smile. It's just—”</p>
+  <p>“The armed forces are doing what they can. The health service is doing what it can. The government is doing what it can.</p>
 
-  <p class="stage">The recording ends. The screen was unlocked. Battery 4%.</p>
+  <p>“We will not be able to broadcast again. I am sorry. I am sorry for all of it. Please look after each other.”</p>
+
+  <p class="stage">The broadcast ends. The screen goes to a test card. The test card remains for four minutes. Then the screen goes dark. It does not come back.</p>
 </div>
 
-<p>The second was recovered from a phone on the floor of a bedroom in the Budehaven area. It is a video filmed through a window, and the voices on it are children.</p>
+<h2 class="dateline">12:00</h2>
+<p class="source">iPhone photograph · Luke Smith · kitchen, Howard Farm Cottages</p>
+
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone 13 · Luke Smith · 12 March, 12:04 · IMG_4351.HEIC · kitchen television, dark</p>
+
+  <p>The kitchen television, photographed at an angle from the doorway. The screen is dark. The reflection in the glass shows the window behind the camera, the garden beyond it, and the shape of a man standing in the doorway holding a phone.</p>
+
+  <p>The ticker is gone. The studio is gone. The newsreader is gone.</p>
+
+  <p>The recovery team noted that the television was still plugged in. It had power. It had power for the next five years, as long as the batteries held out. The batteries did not hold out. The television did not come back on.</p>
+</div>
+
+<h2 class="dateline">14:00</h2>
+<p class="source">iPhone voice note · Jamie Sier · Howard Lane · 1m 48s · transcribed</p>
 
 <div class="transcript">
-  <p class="stage">The camera is filming down onto a residential street. Two children's voices, both young.</p>
+  <p>“Luke. Luke, it's Jamie. I'm at the bottom of the lane. I've come down to look. I know you said wait. I waited. I waited until the broadcast. The broadcast is done. So I've come down to look.</p>
 
-  <p><span class="spk">CHILD 1:</span> “They're doing it again. Look. They're all doing it again.”</p>
+  <p>“There's nobody on the lane. There's nobody at the crossroads. There's a car parked across the road at the bottom of the lane, a blue one, the door's open. There's nobody in it. I've had a look. There's a handbag on the passenger seat. That's it. That's all there is.</p>
 
-  <p><span class="spk">CHILD 2:</span> “They're not doing anything. They're just standing.”</p>
+  <p>“I'm going to walk to the crossroads. I'm going to look up the A3073 towards town and I'm going to look up the lane towards the farm and then I'm going to come back. I'm not going into town. I'm not going to be a hero. I'm just going to look.</p>
 
-  <p><span class="spk">CHILD 1:</span> “That's what they do. That's what they do now.”</p>
+  <p>“Luke — I can hear something. Not close. Down the road. Towards town. It's like — it's like a clicking. A lot of clicking. Like someone tapping a fingernail on a table.</p>
 
-  <p class="stage">The camera zooms. Six or seven figures stand in the middle of the road, facing different directions. None of them move for eleven seconds.</p>
-
-  <p><span class="spk">CHILD 2:</span> “Mum said not to film it. Mum said to come away from the window.”</p>
-
-  <p><span class="spk">CHILD 1:</span> “Mum's on the phone crying. She's been on the phone crying for an hour.”</p>
-
-  <p class="stage">A figure in the street below turns its head towards the window. It cannot possibly have heard them. It turns anyway.</p>
-
-  <p><span class="spk">CHILD 2:</span> “It's looking at us. It's looking at us. It's looking at—”</p>
-
-  <p class="stage">The camera is pulled away. The video ends. The phone was found on the bedroom floor. The house was empty.</p>
+  <p>“I'm coming back. I'm coming back now. I'll see you at the farm in ten minutes.”</p>
 </div>
 
-<!-- ============================================================ -->
-<!-- SCENE 8                                                       -->
-<!-- ============================================================ -->
+<h2 class="dateline">14:30</h2>
+<p class="source">iPhone photograph · Luke Smith · bottom of Howard Lane, looking towards Stratton</p>
 
-<h2 class="dateline">Saturday 14 March — 16:50</h2>
+<div class="photo">
+  <h4>Photograph — Recovered</h4>
+  <p class="meta">iPhone 13 · Luke Smith · 12 March, 14:30 · IMG_4357.HEIC · taken from inside the van, engine running</p>
+
+  <p>The bottom of Howard Lane, seen through the van's windscreen. The hedge on the left, the gatepost on the right, the T-junction beyond. The road is wet and there is a wheelie bin on its side at the far kerb.</p>
+
+  <p>Across the junction, spread in a loose line from the left hedge to the right, are nine figures. They are standing on the tarmac, facing away from the camera, in the direction of Stratton. They are not walking. Several are angled slightly differently from the others, as though they had each stopped mid-step and never started again. The nearest is perhaps twenty metres away.</p>
+
+  <p>In the bottom right of the frame, on the van's dashboard, is a mug. In the bottom left is the corner of a folded OS map.</p>
+
+  <p>The recovery team noted the reflection in the windscreen. In the glass, faintly, over the figures, you can see the interior of the van: a man's hands on the wheel, and a second man in the passenger seat, turned towards him, talking.</p>
+</div>
+
+<h2 class="dateline">15:00</h2>
 <p class="source">Family laptop journal · Luke Smith</p>
 
 <blockquote class="extract">
-  <p>I've been going over it all afternoon. The town is gone. Not gone as in destroyed. Gone as in there's nothing left that behaves like a town.</p>
+  <p>They're here. Not at the farm. At the bottom of the lane. Nine of them. They're not moving. They're just standing there, facing Stratton. I don't know what that means. I don't know if they know the farm is here.</p>
 
-  <p>They're not fast. They're not smart. But they're not nothing. They're a pressure. They build up. They come at you from the sides. They don't stop when you shout. They don't stop when you hit them. They stop when they're on the ground, and even then they keep moving until they can't.</p>
+  <p>Jamie came back from the crossroads at half two. He was shaking. He said he heard the clicking. He said it was like someone tapping a fingernail on a table. He said there were more of them up the A3073, in the distance, walking towards town. He said they weren't running. He said they don't need to run.</p>
 
-  <p>I've read about this. I've read every book. The thing the books get wrong is the sound. They always describe moaning. It's not moaning. It's a click. A soft click, like someone tapping a fingernail on a table. When there's one, you can ignore it. When there's twenty, it's the loudest sound in the world.</p>
+  <p>I've moved the van. It's parked across the drive now with the inverter running, so it's acting as a wall and a power station at the same time. I've put the second drive under the trampoline — buried in a pelican case with silica gel and a spare battery, forty centimetres down, marked on my map. If we have to leave, we leave with the first drive. The second one is insurance.</p>
 
-  <p>Jamie's coming back over tonight with Alice and Toby. They're going to stay in the main house with Amanda and Josh and the kids. My parents are in the lodge. That makes thirteen of us on the farm. Thirteen mouths. The garden is good but it isn't thirteen people good. Not for long.</p>
+  <p>We've got the family meeting tonight. All of us in the main house. John and Marilyn. Amanda and Josh. Jamie and Alice and Toby. Fiona. The children. I'm going to tell them what I know and what I don't know. I'm going to tell them the truth. The truth is that we're on our own now, and we've got a fence and a garden and a battery bank, and that's more than most people have got.</p>
 
-  <p>The Starlink is still up. I've downloaded the OS maps for the whole of north Cornwall. A medical manual. A water treatment guide. A book on edible plants. Two hundred hours of music, eighty films, every photo we've ever taken. It's all on a drive, copied to a second drive, and I'm going to bury the second drive in a waterproof box under the trampoline. That sounds mad. It is mad. But it's the kind of mad that keeps you alive.</p>
+  <p>The truth is also that the water is the thing. We've got ten days. Maybe fourteen. After that we need a plan.</p>
 
-  <p>Power's fine. Batteries at 94%, sun out all afternoon. Van charged. Inverter set up. Crowbar by the door, headtorches on the hooks, water butts full.</p>
-
-  <p>I'm going to write a proper plan tonight. A real one. Who does what. Where we go if the lane is compromised. What we do if the garden fails. What we do if one of us gets bitten. I'm going to write it down and I'm going to make everyone read it.</p>
+  <p>I'm going to write the plan tonight. A real one. Who does what. Where we go if the lane is compromised. What we do if the garden fails. What we do if one of us gets bitten. I'm going to write it down and I'm going to make everyone read it.</p>
 
   <p>Mason asked me if we were going to be okay. I said yes. He looked at me the way he does. I don't know if he believed me.</p>
 
   <p class="sig">L.</p>
 </blockquote>
 
+<div class="pagebreak"></div>
+
 <!-- ============================================================ -->
-<!-- SCENE 9                                                       -->
+<!-- DAY FIVE                                                      -->
 <!-- ============================================================ -->
 
-<h2 class="dateline">Sunday 15 March — 21:30</h2>
+<h3 class="day">Day Five — The Silence</h3>
+<div class="daydate">Friday 13 March</div>
+
+<h2 class="dateline">06:00</h2>
 <p class="source">Family laptop journal · Siobhan Smith</p>
 
 <blockquote class="extract">
-  <p>Day two. Everyone is still alive. I'm going to keep writing that sentence at the end of each entry until it stops being true, and then I'm going to keep writing it anyway.</p>
+  <p>Day five. Everyone is still alive. I'm going to keep writing that sentence at the end of each entry until it stops being true, and then I'm going to keep writing it anyway.</p>
 
-  <p>We had the meeting tonight. All of us in the main house, thirteen people and a dog around Amanda's kitchen table, and Luke stood up and went through the plan on the back of an OS map. He was good. He was calm. He didn't make it sound like a war. He made it sound like a job — a job with shifts and rotas and rules, which is the only way to get people to do anything.</p>
+  <p>The internet is gone. The Starlink dropped out at four this morning and it hasn't come back. Luke says the ground stations are down, not the satellites. He says the dish is still pointing at the sky and it's still drawing power and it's still trying, and there's no one at the other end to answer. He says it's like shouting down a well.</p>
+
+  <p>The television is dark. The radio is static. The phones have no bars. The only voices in the world are the ones in this house and the ones in the farmhouse and the ones in the lodge and the ones in the cottages.</p>
+
+  <p>We had the meeting last night. All of us in the main house, fourteen people and a dog around Amanda's kitchen table, and Luke stood up and went through the plan on the back of an OS map. He was good. He was calm. He didn't make it sound like a war. He made it sound like a job — a job with shifts and rotas and rules, which is the only way to get people to do anything.</p>
 
   <p>The rules, as agreed:</p>
 
@@ -652,293 +872,12 @@ Jamie Sier, 44. Openreach colleague and friend of Luke. Lives on the western edg
   <p class="sig">S.</p>
 </blockquote>
 
-<!-- ============================================================ -->
-<!-- SCENE 10                                                      -->
-<!-- ============================================================ -->
-
-<h2 class="dateline">Monday 16 March — 19:12</h2>
-<p class="source">iPhone video · Siobhan Smith · the Smiths' kitchen · 8m 40s · transcribed excerpts</p>
-
-<p>On Monday evening Siobhan Smith propped her phone on a fruit bowl and left it running. The recording is deliberate. It is the only full conversation in the recovered material.</p>
-
-<div class="transcript">
-  <p class="stage">Present: Luke Smith, Siobhan Smith, Jamie Sier, Amanda Allen, Josh Allen and John Smith. The children are in the main house. A pot of something is steaming on the hob.</p>
-
-  <p><span class="spk">SIOBHAN:</span> “Say it again for the camera. Start from the beginning.”</p>
-
-  <p><span class="spk">LUKE:</span> “The internet's going. Not gone. Going. Starlink's still up but the gateways sit in ground stations and the ground stations need power and staff. A few more days and the packets will stop. When the packets stop, I've got the drives. That's it. That's the library.”</p>
-
-  <p><span class="spk">JAMIE:</span> “What about the phones? Mobile?”</p>
-
-  <p><span class="spk">LUKE:</span> “Look at yours. No bars since yesterday lunchtime. The mast on the A39 will have a generator, but the generator needs fuel, and the fuel needs a road, and the road needs people who aren't standing in it. It's not coming back.”</p>
-
-  <p><span class="spk">AMANDA:</span> “So we're on our own.”</p>
-
-  <p><span class="spk">LUKE:</span> “We're not on our own. We're with each other. That's not the same thing as being on our own, but it's not the same thing as having the whole world on speed dial either. I need everyone to understand the difference.”</p>
-
-  <p class="stage">Pause. The pot bubbles.</p>
-
-  <p><span class="spk">JOHN:</span> “How long?”</p>
-
-  <p><span class="spk">LUKE:</span> “For what?”</p>
-
-  <p><span class="spk">JOHN:</span> “For the food. For the garden. How long can we do this?”</p>
-
-  <p><span class="spk">LUKE:</span> “If we ration properly and the garden keeps producing and the batteries hold out, we can do weeks. Maybe months. We don't need to survive a year. We need to survive until the world figures out how to be the world again. That's a different problem.”</p>
-
-  <p><span class="spk">JOSH:</span> “And if it doesn't figure it out?”</p>
-
-  <p class="stage">A long pause. Nobody answers.</p>
-
-  <p><span class="spk">SIOBHAN:</span> “Then we make a decision then. Not now. Now we garden.”</p>
-
-  <p><span class="spk">JAMIE:</span> “I want to go and look.”</p>
-
-  <p class="stage">Everyone turns.</p>
-
-  <p><span class="spk">JAMIE:</span> “Not into town. Down the lane. To the bottom, to the crossroads. I want to see what's on the road. I want to know if it's a trickle or a flood. Because if it's a trickle we can manage it. If it's a flood we've got about three days before this farm is surrounded.”</p>
-
-  <p><span class="spk">LUKE:</span> “You go down the lane with me and you go in the van and you keep the engine running and you don't get out. Not for anything.”</p>
-
-  <p><span class="spk">JAMIE:</span> “Agreed.”</p>
-
-  <p><span class="spk">LUKE:</span> “And Jamie — I'm serious. If I say we're going, we're going. You don't argue with me at the bottom of the lane.”</p>
-
-  <p><span class="spk">JAMIE:</span> “You know I'm going to argue with you at the bottom of the lane.”</p>
-
-  <p><span class="spk">LUKE:</span> <span class="stage">(after a pause)</span> “Yeah. I know.”</p>
-
-  <p class="stage">The recording continues for another five minutes: the water system, the rationing, whether Amanda's freezer can be run off the battery bank, where the cars should be parked to block the drive. At 26 minutes and 10 seconds, Siobhan can be heard, off-camera, saying something the microphone barely catches.</p>
-
-  <p><span class="spk">SIOBHAN, off-camera:</span> “There's someone on the lane.”</p>
-
-  <p class="stage">The recording ends.</p>
-</div>
-
-<!-- ============================================================ -->
-<!-- SCENE 11                                                      -->
-<!-- ============================================================ -->
-
-<h2 class="dateline">Monday 16 March — 19:40</h2>
-<p class="source">Compiler's reconstruction · Howard Lane</p>
-
-<p>The someone on the lane was Fiona Trewin. She had been walking for two days. She came up Howard Lane at twenty to eight in the evening, in the dark, with no coat, no phone and no tablets, and she stopped at the gate because she did not know whether the people inside the farm were still people.</p>
-
-<p>Luke and Jamie went down to the gate with torches. The video from the lane, if there was one, has not been recovered. What we have is the account Luke wrote on Wednesday, and the account Mason wrote on Tuesday, and the fact — recorded by everyone — that John Smith put the kettle on.</p>
-
-<p>Fiona Trewin came into the farmyard at 19:52. She was the fourteenth person on the farm. She cried for a long time. Siobhan gave her tea. She slept in the main house with Amanda and Josh and the children, and she has not been found since.</p>
-
-<!-- ============================================================ -->
-<!-- SCENE 12                                                      -->
-<!-- ============================================================ -->
-
-<h2 class="dateline">Tuesday 17 March — 16:05</h2>
-<p class="source">Family laptop journal · Mason Smith, 11 · spelling as written</p>
-
-<blockquote class="extract">
-  <p>dad said we should all keep a record so i am keeping one.</p>
-
-  <p>i dont talk much so this is better for me.</p>
-
-  <p>yesterday there was a person on the lane and dad and uncle jamie went to see and it was a woman from the holiday cottage who ran away and she was not a quiet one she was just a scared one and dad brought her into the yard and she cried for a long time and mum gave her tea and she is in the main house now with amanda and she is called fiona and she lost her phone.</p>
-
-  <p>dad said fiona is a person. he said it like it meant something.</p>
-
-  <p>today i did the fence with dad. the fence is ok. the gate is ok. the water is ok. there are 14 of us now.</p>
-
-  <p>things i have noticed:</p>
-
-  <p>1. they dont like the cold.<br>
-  2. they dont like the wind. when it is windy they turn around and go back down the lane.<br>
-  3. they make a clicking. if you are quiet you can count how many.<br>
-  4. they always come from the same place. the bottom of the lane. they never come from the field. i dont know why. dad says it is because the field is harder to walk in and they go where the road goes. i think he is right but i dont like it.<br>
-  5. ivy is scared but she is not saying it.<br>
-  6. i am scared but i am not saying it.</p>
-
-  <p>i looked at the sky tonight and i could see the dish on the side of the house. it is still working. dad says it is the last working thing that talks to the outside world.</p>
-
-  <p>i think we should keep it working.</p>
-
-  <p class="sig">m.</p>
-</blockquote>
-
-<p>Later that afternoon, somebody in the household — the recovery team believes it was Mason, using his mother's phone — took a photograph of the field beyond the back fence.</p>
+<h2 class="dateline">16:00</h2>
+<p class="source">iPhone photograph · Amanda Allen · back garden, looking east</p>
 
 <div class="photo">
   <h4>Photograph — Recovered</h4>
-  <p class="meta">iPhone 11 · attributed to Mason Smith · 17 March, 16:20 · IMG_9011.HEIC · landscape · zoomed</p>
-
-  <p>Taken from the garden fence, looking east across the field towards the Neet valley. The light is flat and grey. The field is winter rough: wet grass, a line of rushes, the hedge at the far edge. The camera has been zoomed, so the image is soft and slightly pixelated at the edges.</p>
-
-  <p>In the middle distance, roughly where the field path runs down towards the valley, there are seven figures standing in a loose cluster. They are not walking. They are facing, more or less, towards the camera. They are too far away for faces, but the shapes are legible — adult, upright, still. One of them, the fourth from the left, is holding its head at an angle that is not quite right.</p>
-
-  <p>The recovery team counted the figures four times. There are seven. Mason's journal, written the same afternoon, does not mention them. The journal entry of 21 March, written by his aunt, records him standing at the end of the garden and saying the number eleven. Between 17 and 21 March, the number went from seven to eleven.</p>
-</div>
-
-<!-- ============================================================ -->
-<!-- SCENE 13                                                      -->
-<!-- ============================================================ -->
-
-<h2 class="dateline">Wednesday 18 March — 23:40</h2>
-<p class="source">Family laptop journal · Luke Smith</p>
-
-<blockquote class="extract">
-  <p>Fiona Trewin is asleep in the main house. She walked in from the fields on Monday evening, two days after she recorded that voice note on the A3073, with no phone, no tablets, and a story that doesn't entirely add up. She says she spent two nights in a shed at the bottom of a field and came up through the valley. That's not a walk I'd like to do in March. But she's not lying, I don't think. She's just not telling all of it. Neither would I.</p>
-
-  <p>She knows things about the cottages that I don't — who has a key, what's in the holiday lets, which of the neighbours left and which are still in. She's frightened and she's sharp and she's got a temper, and when my dad suggested she might be a risk she looked at him and said: “John, I've lived in that cottage for nineteen years and I've watched you put your bins out every Thursday. I'm not a risk. I'm a neighbour.”</p>
-
-  <p>My dad put the kettle on.</p>
-
-  <p>Jamie and I went down the lane today. We didn't get to the crossroads. We got to the bottom of the lane, where it meets the hedge, and we stopped and kept the engine running and watched for four minutes. There were nine of them on the road. Not moving. Just standing in a loose line, all facing the same way, like they were waiting for a bus that wasn't coming. One of them turned its head when the van's heater fan clicked over. It couldn't see us from the bottom of the lane. It turned anyway.</p>
-
-  <p>Jamie said: “They're not organised.”</p>
-
-  <p>I said: “No. But they're not random either.”</p>
-
-  <p>He said: “What's the difference?”</p>
-
-  <p>I said: “The difference is what happens in a week.”</p>
-
-  <p>We came back up. I stood on the drive with the van door open and the inverter humming and I looked up at the panels and the dish and the garden and I thought: this is the best-prepared house in the parish and it still isn't enough to be comfortable. It's enough to buy time. That's all any of this is. Buying time.</p>
-
-  <p>Tomorrow I need to go out again. The list is short: flour, salt, oil, any antibiotics left on a shelf anywhere, and a proper look at the pharmacy that Fiona couldn't get into. I want to go to the industrial estate first, the units on the way into town. There are four or five lock-ups there that belong to tradesmen. There'll be tools, diesel, maybe a generator. Things we can trade or use.</p>
-
-  <p>Jamie wants to come. Alice doesn't want him to come. Nobody's happy.</p>
-
-  <p class="sig">L.</p>
-</blockquote>
-
-<p>Luke took one photograph from the bottom of the lane. It is the image the recovery team kept returning to.</p>
-
-<div class="photo">
-  <h4>Photograph — Recovered</h4>
-  <p class="meta">iPhone 13 · Luke Smith · 18 March, 13:06 · IMG_4512.HEIC · taken from inside the van, engine running</p>
-
-  <p>The bottom of Howard Lane, seen through the van's windscreen. The hedge on the left, the gatepost on the right, the T-junction beyond. The road is wet and there is a wheelie bin on its side at the far kerb.</p>
-
-  <p>Across the junction, spread in a loose line from the left hedge to the right, are nine figures. They are standing on the tarmac, facing away from the camera, in the direction of Stratton. They are not walking. Several are angled slightly differently from the others, as though they had each stopped mid-step and never started again. The nearest is perhaps twenty metres away.</p>
-
-  <p>In the bottom right of the frame, on the van's dashboard, is a mug. In the bottom left is the corner of a folded OS map.</p>
-
-  <p>The recovery team noted the reflection in the windscreen. In the glass, faintly, over the figures, you can see the interior of the van: a man's hands on the wheel, and a second man in the passenger seat, turned towards him, talking.</p>
-</div>
-
-<!-- ============================================================ -->
-<!-- SCENE 14                                                      -->
-<!-- ============================================================ -->
-
-<h2 class="dateline">Thursday 19 March — 10:02</h2>
-<p class="source">iPhone video · unattributed · vehicle near the Bude Canal · 1m 44s · transcribed</p>
-
-<div class="transcript">
-  <p class="stage">The footage is shaky, filmed from inside a car, through a windscreen. The car is stopped on a minor road near the canal. A young man's voice, high and fast.</p>
-
-  <p><span class="spk">VOICE:</span> “I'm not going anywhere near the town. I'm not going anywhere near it. I'm going to go down the canal path on foot, all the way up to the lock, and there's a footbridge, and then I'm across the river and I'm gone. I've got water and I've got a phone and that's it. That's enough. That's enough to get to my sister's in Launceston.”</p>
-
-  <p class="stage">The camera is lifted. Through the windscreen, a figure walks slowly across the road ahead, from left to right. Then another. Then another. They are moving in the same direction, all of them, all the same way.</p>
-
-  <p><span class="spk">VOICE:</span> “They're going somewhere. They're all going the same way. Why are they all going the same way?”</p>
-
-  <p class="stage">The camera follows. At the edge of the frame, in the middle distance, a man is running up the towpath, away from the camera. Three figures behind him are walking. Not running. Walking. The man stops, panting, and looks back. He shouts something inaudible. The figures keep walking towards him at the same steady pace. He shouts again. They don't stop.</p>
-
-  <p><span class="spk">VOICE:</span> “Mate. Mate, run. Why are you stopping? Why are you stopping to shout at them?”</p>
-
-  <p class="stage">The man on the towpath turns and runs again, slower now. He stumbles on the edge of the path. He goes down on one knee. He gets up. The figures are forty metres behind him and closing the way water closes.</p>
-
-  <p class="stage">The camera is lowered. The car's engine starts.</p>
-
-  <p><span class="spk">VOICE:</span> “I can't help him. I can't help him. I'm sorry.”</p>
-
-  <p class="stage">The video ends. The phone was recovered from the footwell of the vehicle. The driver has not been identified.</p>
-</div>
-
-<p>A single photograph was taken from the same phone at 10:04, two minutes after the video ended.</p>
-
-<div class="photo">
-  <h4>Photograph — Recovered</h4>
-  <p class="meta">iPhone X · unattributed · 19 March, 10:04 · IMG_0447.JPG · taken from a car window, moving</p>
-
-  <p>The Bude Canal towpath, looking north. The water is on the left, flat and brown. The path is on the right, a pale strip of gravel between the canal and the hedge.</p>
-
-  <p>Halfway up the path, a man is running away from the camera. He is wearing a grey hoodie and jeans. He is caught mid-stride, one foot off the ground. He has turned his head to look back over his shoulder.</p>
-
-  <p>Behind him, in the distance, on the same path, there are three figures walking. There is no urgency in the way they are walking. There is no urgency in the way anyone in any of these images is walking.</p>
-
-  <p>The recovery team could not identify the man in the hoodie. He has not been reported missing. He has not been reported found.</p>
-</div>
-
-<!-- ============================================================ -->
-<!-- SCENE 15                                                      -->
-<!-- ============================================================ -->
-
-<h2 class="dateline">Friday 20 March — 20:15</h2>
-<p class="source">Family laptop journal · Siobhan Smith</p>
-
-<blockquote class="extract">
-  <p>Luke and Jamie are back. It took them six hours to do a trip that should have taken ninety minutes, and they came back with flour, salt, a box of oil, four litres of diesel, a small generator, and half a strip of antibiotics that Luke found in a vet's cabinet in the industrial estate, which he says he doesn't want to use unless we absolutely have to, and which I have hidden in a place that nobody except me knows about.</p>
-
-  <p>They didn't talk for the first hour. Then Jamie told me. They got as far as the turning on the A3073 and there was a group of them across the road, maybe fifteen, and they had to go back round through the industrial estate, and on the way back through they saw a man inside one of the units, alive, in a workshop, and he shouted to them and asked them to take him with them and Luke said no.</p>
-
-  <p>I said: “Why did you say no?”</p>
-
-  <p>Luke said: “Because he had a bad leg and he couldn't run, and because if I stopped the van for him I'd have stopped it for the four that were behind him, and because he knew what he was asking when he asked it.”</p>
-
-  <p>He said it flat. He said it the way he talks about a fault on a line — the fault is there, the fault is not going to move, here is what we do about the fault. But he's been in the plant room since they got back and he hasn't eaten and he doesn't think I can hear him when he's in there.</p>
-
-  <p>I can hear him. He's not doing anything. He's just sitting with the map open.</p>
-
-  <p>The batteries are at 71%. The sun has been thin all week and the rationing is starting to bite. We've got the freezer off now and the hot water is on a timer. Everyone's cold and everybody's cross and it's only day seven. That's the thing nobody tells you. The zombies are the easy part. The cold is what gets under the door.</p>
-
-  <p>Ivy has stopped asking about the trampoline.</p>
-
-  <p class="sig">S.</p>
-</blockquote>
-
-<p>Luke's phone contains one photograph from that afternoon. The recovery team found it among the images from the industrial estate.</p>
-
-<div class="photo">
-  <h4>Photograph — Recovered</h4>
-  <p class="meta">iPhone 13 · Luke Smith · 20 March, 14:32 · IMG_4531.HEIC · taken from the van, at distance</p>
-
-  <p>A row of light-industrial units on a wet tarmac yard. The units are grey metal, roller-shuttered, with a faded sign above the third one reading <em>J. ROWE &amp; SON — FABRICATION</em>. The third shutter is down to about the height of a man's chest.</p>
-
-  <p>In the gap under the shutter, there is a face. A man, perhaps fifty, greying, looking out towards the camera. One hand is visible on the bottom edge of the shutter, holding it up. The other hand is braced against the doorframe.</p>
-
-  <p>The rest of the yard is empty. The recovery team noted that the photograph is perfectly steady. It is not blurred and it is not tilted. Luke Smith stopped the van, wound down the window, and took a photograph of this man before driving away.</p>
-</div>
-
-<!-- ============================================================ -->
-<!-- SCENE 16                                                      -->
-<!-- ============================================================ -->
-
-<h2 class="dateline">Saturday 21 March — 14:30</h2>
-<p class="source">Family laptop journal · Amanda Allen · using Siobhan's login</p>
-
-<blockquote class="extract">
-  <p>I'm writing this because Siobhan said we should all write something and I've been putting it off for a week.</p>
-
-  <p>I don't agree with my brother. There. That's the thing I've been not writing.</p>
-
-  <p>I don't think we should stay. I think we should take the cars and go north, to Mum's cousin in Devon, or further, to somewhere with fewer people in it. Luke says the roads are a trap. Luke says the roads are where everyone dies. But the farm is a trap too, it's just a slower one. We're on a dead-end lane with one way out and every day there are more of them at the bottom of it.</p>
-
-  <p>I said this last night and Josh said “where would we even go” and I didn't have an answer, and Luke didn't shout, he just said: “Amanda, I'll go anywhere you want to go, the day you can tell me what's at the other end of it.” And I couldn't tell him. And that's the whole argument, really. That's the entire thing. He's right and I hate it.</p>
-
-  <p>The kids are coping better than the adults. Teddy has made a game of the fence check. Bri doesn't understand but she's happy, she's got her cousins and a garden and a dog. Ivy is quiet. Mason is quieter. I watched him this morning standing at the far end of the garden just looking out at the field for about ten minutes, completely still, and when I asked what he was doing he said: “Counting.”</p>
-
-  <p>I said: “Counting what?”</p>
-
-  <p>He said: “Them. There's eleven.”</p>
-
-  <p>There were eleven. I counted on my way back to the house. There were eleven.</p>
-
-  <p class="sig">A.</p>
-</blockquote>
-
-<p>Amanda Allen took a photograph of the field that morning. It is the last photograph taken from the farm that shows the field in daylight.</p>
-
-<div class="photo">
-  <h4>Photograph — Recovered</h4>
-  <p class="meta">iPhone 12 · Amanda Allen · 21 March, 10:15 · IMG_6603.HEIC · landscape · clear morning</p>
+  <p class="meta">iPhone 12 · Amanda Allen · 13 March, 16:00 · IMG_6603.HEIC · back garden, looking east</p>
 
   <p>The field beyond the back fence, taken from the garden, looking east. The grass is wet. The hedge at the far side is dark and thick and the sky above it is pale and clear.</p>
 
@@ -947,115 +886,38 @@ Jamie Sier, 44. Openreach colleague and friend of Luke. Lives on the western edg
   <p>In the foreground of the photograph, at the bottom of the frame, the top rail of the garden fence runs from left to right. The recovery team noted that the fence is intact. It has not been climbed. In the eleven days the field was watched, nobody ever recorded one of the quiet ones crossing the fence.</p>
 </div>
 
-<!-- ============================================================ -->
-<!-- SCENE 17                                                      -->
-<!-- ============================================================ -->
-
-<h2 class="dateline">Saturday 21 March — 16:48</h2>
-<p class="source">iPhone video · unattributed · northern edge of Bude · 3m 22s · filmed from an upstairs window</p>
-
-<div class="transcript">
-  <p class="stage">The camera is steady, braced against a window frame. Below, a residential street. A young woman in a high-vis jacket — a delivery rider, helmet still on, backpack still on — comes into frame from the left at a jog.</p>
-
-  <p class="stage">Behind her, at the far end of the street, five figures emerge from a side road. They are walking.</p>
-
-  <p><span class="spk">WOMAN, below, shouting:</span> “Dave! Dave, open the door! Open the door!”</p>
-
-  <p class="stage">She reaches a house and hammers on the door. The camera zooms. The door does not open.</p>
-
-  <p><span class="spk">WOMAN:</span> “Dave! I know you're in there, your car's outside, open the door!”</p>
-
-  <p class="stage">A curtain twitches in the house. The door does not open.</p>
-
-  <p class="stage">The figures are now twenty metres away. The woman stops hammering. She looks at the door. She looks at the figures. She looks at the door again.</p>
-
-  <p><span class="spk">WOMAN, quieter, almost calm:</span> “Right. Right, okay.”</p>
-
-  <p class="stage">She turns and runs again, past the house, towards the far end of the street. The figures do not change pace. They follow.</p>
-
-  <p class="stage">At the end of the street, a second group of figures is coming the other way. Four of them. They are not walking. They are not moving at all. They are standing in the mouth of the road, facing her.</p>
-
-  <p class="stage">The woman stops in the middle of the road. She turns around. She turns back. The camera zooms as far as it will go and the image becomes a blur of high-vis and grey.</p>
-
-  <p class="stage">She does not scream. That is the thing we keep coming back to, in the recovery team. She does not scream. She stands in the middle of the road with her arms out, like someone waiting to be told off, and she says something that the phone's microphone does not catch.</p>
-
-  <p class="stage">Then the street is full of them and the camera is pulled away from the window and the recording ends.</p>
-</div>
-
-<p>The same phone contains one further photograph, taken the next morning from the same window.</p>
-
-<div class="photo">
-  <h4>Photograph — Recovered</h4>
-  <p class="meta">iPhone 12 · unattributed · 22 March, 08:12 · IMG_1208.HEIC · morning light</p>
-
-  <p>The same residential street, empty. The bins are out. A cat sits on a wall at the left of the frame, looking towards the camera.</p>
-
-  <p>In the middle of the road, alone, lies a high-vis jacket. It is spread out flat, arms out, exactly as if a person had been wearing it and then simply stopped. There is no other clothing. There is no blood that the recovery team could find in the image. There is no one else in the street.</p>
-
-  <p>The cat is the only living thing in the photograph. The recovery team noted that the cat is looking at the camera, not at the jacket. They noted this and had no idea what to do with it.</p>
-</div>
-
-<!-- ============================================================ -->
-<!-- SCENE 18                                                      -->
-<!-- ============================================================ -->
-
-<h2 class="dateline">Sunday 22 March — 22:50</h2>
-<p class="source">Family laptop journal · Siobhan Smith</p>
+<h2 class="dateline">16:20</h2>
+<p class="source">Family laptop journal · Mason Smith, 11 · spelling as written</p>
 
 <blockquote class="extract">
-  <p>The garden meeting. This is what it came to. We sat in the kitchen and talked about vegetables like it was a war cabinet.</p>
+  <p>i counted them. there are eleven. they are in the field. they are not moving.</p>
 
-  <p>The beds are producing: kale, chard, the last of the leeks, some carrots that are small but sweet, salad leaves, the herbs. The polytunnel has tomatoes coming on and a lot of things that aren't ready. The potatoes aren't in yet. That's the thing that's bothering Luke. He says we planted for a summer that isn't going to happen the way we thought it would and we should have put the potatoes in earlier.</p>
+  <p>dad says they dont like the cold and they dont like the wind. he says that is why they stay at the hedge. i dont know if that is true.</p>
 
-  <p>We decided: harvest the lot. Everything that's ready, take it now. Nothing left in the ground for the quiet ones to stand on and nothing to be lost if we have to leave in a hurry. Amanda said that if we harvest everything now we'll have nothing in three weeks. Luke said three weeks is a fantasy and we need to be thinking in days. They argued. John told them both to shut up and said he'd been growing vegetables since before either of them were born and that you don't harvest a leek until you want it, but if you want it now, then you want it now.</p>
+  <p>i am scared but i am not saying it.</p>
 
-  <p>We harvested. All of us, in the dark, with headtorches, in the rain. Thirteen people and a garden. Ivy pulled carrots and put them in a bucket and didn't say a word. Mason did the whole polytunnel by himself. At the end we had eleven crates of produce on the kitchen floor and everyone stood around looking at it like it was gold.</p>
+  <p>the dog keeps looking at the field. he does not bark. he just looks.</p>
 
-  <p>It is gold. It's the only gold there is now.</p>
+  <p>i think we should keep the dish working. dad says it is the last working thing that talks to the outside world. i think we should keep it working even if nobody answers.</p>
 
-  <p>The Starlink dropped out for four hours this afternoon. When it came back Luke sat down at the laptop and downloaded everything he could think of for four hours straight. He's got the whole of the OS maps for the southwest now, at 1:25,000. He's got the tide tables. He's got a book on foraging, a book on field medicine, a book on knots, and a manual on how to maintain a generator.</p>
-
-  <p>He said: “If it goes again and doesn't come back, we've got what we've got.”</p>
-
-  <p>He said it in the same voice he uses for everything. I've been married to him for fifteen years and I still can't always tell the difference between calm and frightened with him.</p>
-
-  <p class="sig">S.</p>
+  <p class="sig">m.</p>
 </blockquote>
 
-<p>Siobhan Smith photographed the kitchen floor before they cleared it.</p>
-
-<div class="photo">
-  <h4>Photograph — Recovered</h4>
-  <p class="meta">iPhone 11 · Siobhan Smith · 22 March, 21:48 · IMG_9034.HEIC · phone flash, low light</p>
-
-  <p>A kitchen floor, seen from standing height. Eleven plastic crates arranged in three rows. Kale and chard, a lot of it. Leeks laid flat, their roots still muddy. Carrots in a bucket. A crate of tomatoes, pale and not quite ripe. Herbs. Some potatoes, small ones. A single crate at the back holds nothing but onions.</p>
-
-  <p>Around the crates, at the edges of the frame, are feet. Nine pairs of feet, in wellies and trainers and one pair of children's light-up shoes, all pointing inwards towards the produce.</p>
-
-  <p>The recovery team noted that the floor is clean and the crates are neat. This is not what a panic looks like. This is what a household looks like when it has been told what to do and has done it.</p>
-</div>
-
-<!-- ============================================================ -->
-<!-- SCENE 19                                                      -->
-<!-- ============================================================ -->
-
-<h2 class="dateline">Monday 23 March — 20:58</h2>
+<h2 class="dateline">23:47</h2>
 <p class="source">Family laptop journal · Luke Smith</p>
 
 <blockquote class="extract">
-  <p>Last night there were figures in the field. Not on the lane. In the field, past the back fence, standing in the dark where the fence meets the hedge. Eleven of them. Mason counted.</p>
+  <p>Eleven of them. In the field. Past the back fence. Standing in the dark where the fence meets the hedge.</p>
 
-  <p>They didn't do anything. They stood there. They stood there until it got light. When Josh went out at six with a torch they were still there, in the same positions, facing the house. Josh shone the torch at them. They didn't react. He came back in. When he went out again at seven they were gone.</p>
+  <p>They've been there since this afternoon. They don't do anything. They stand. They face the house. When Josh went out at dusk with a torch they didn't react. When he went out again at nine they were still there, in the same positions, facing the house.</p>
 
   <p>I don't know what that means. I've been thinking about it all day.</p>
 
-  <p>They came from the lane for a week. Now they're in the field. That's new. That's the first new thing in a week and new things are bad. It means the lane is full enough that they're spreading out. It means the field path from the valley is open. It means we've got two approaches now instead of one.</p>
+  <p>They came from the lane for four days. Now they're in the field. That's new. That's the first new thing in four days and new things are bad. It means the lane is full enough that they're spreading out. It means the field path from the valley is open. It means we've got two approaches now instead of one.</p>
 
-  <p>I've moved the van. It's parked across the drive now with the inverter running, so it's acting as a wall and a power station at the same time. I've put the second drive under the trampoline — buried in a pelican case with silica gel and a spare battery, forty centimetres down, marked on my map. If we have to leave, we leave with the first drive. The second one is insurance.</p>
+  <p>The batteries are at 71%. The sun has been thin all week and the rationing is starting to bite. We've got the freezer off now and the hot water is on a timer. Everyone's cold and everybody's cross and it's only day five. That's the thing nobody tells you. The zombies are the easy part. The cold is what gets under the door.</p>
 
-  <p>I keep thinking about the man in the industrial estate. The one with the bad leg. He's not going to make it. He knows he's not going to make it. He knew when he asked.</p>
-
-  <p>Siobhan says I did the right thing. I don't know if there's a right thing. I think there's just what you can carry.</p>
+  <p>Ivy has stopped asking about the trampoline.</p>
 
   <p>I'm going to try the Starlink one more time tomorrow. I've got a message I want to send. If it goes through, good. If it doesn't, it doesn't matter.</p>
 
@@ -1065,41 +927,64 @@ Jamie Sier, 44. Openreach colleague and friend of Luke. Lives on the western edg
 </blockquote>
 
 <!-- ============================================================ -->
-<!-- SCENE 20                                                      -->
+<!-- EPILOGUE — THE SURVEY TEAM                                    -->
 <!-- ============================================================ -->
 
-<h2 class="dateline">Monday 23 March — 21:47</h2>
-<p class="source">Starlink terminal log · Howard Farm Cottages · outbound image, single file, 1.2 MB</p>
+<div class="pagebreak"></div>
 
-<p>At 21:47 Luke Smith transmitted one image. It was the last packet to leave Howard Farm Cottages.</p>
+<h2 class="section">Epilogue — The Survey Team</h2>
 
-<div class="photo">
-  <h4>Photograph — Transmitted</h4>
-  <p class="meta">iPhone 13 · Luke Smith · 23 March, 21:45 · IMG_4588.HEIC · outbound via Starlink · no caption</p>
+<p>On 14 July, in the fifth year after the outbreak, a survey team from the Poughill settlement went down Howard Lane. There were four of them. Their names are recorded in the settlement register. Their radio log is reproduced below.</p>
 
-  <p>Taken from the kitchen window, looking out over the back garden. In the foreground: the kitchen sill, a mug, a folded tea towel. Midground: the trampoline, the raised beds — harvested and bare — the polytunnel, the fence.</p>
+<div class="radio">
+  <h4>Radio log · Survey Team Two · Poughill Settlement · 14 July, Year 5</h4>
 
-  <p>Background: the field beyond the fence, at the limit of the torchlight. Eleven figures are standing in a loose line along the hedge, facing the house. None of them is moving. The torchlight catches the nearest three. The rest are shapes against the dark.</p>
+  <p><strong>13:10</strong> SURVEY TWO: Poughill, this is Survey Two. We're at the farm. Howard Lane. The gate's open. The lane's clear.</p>
 
-  <p>The trampoline is empty. The garden is tidy. The gate is closed.</p>
+  <p><strong>13:11</strong> POUGHILL: Copy, Survey Two. Proceed to the house. Report on condition.</p>
 
-  <p>No text was transmitted with the image. The terminal remained powered and pointed at the sky for a further eighteen hours. It received data. It sent nothing else.</p>
+  <p><strong>13:12</strong> SURVEY TWO: Copy.</p>
+
+  <p><strong>13:40</strong> SURVEY TWO: Poughill, we're at the house. The front door's open. It's been open a long time. No sign of forced entry. No sign of violence. The kitchen's tidy. There's a note on the fridge.</p>
+
+  <p><strong>13:41</strong> POUGHILL: Say again the note.</p>
+
+  <p><strong>13:42</strong> SURVEY TWO: It says: “WE ARE IN THE GARDEN.” Child's handwriting. Blue felt-tip. There's a drawing of a dog under it.</p>
+
+  <p><strong>13:43</strong> POUGHILL: Copy. Any sign of the family?</p>
+
+  <p><strong>13:44</strong> SURVEY TWO: Negative. The house is empty. The garden's been harvested. The trampoline's still up. We've got the laptop. Drives are intact. We're downloading now.</p>
+
+  <p><strong>13:52</strong> SURVEY TWO: Poughill, we're going to go down to the field. We'll call in when we're at the hedge.</p>
+
+  <p><strong>13:53</strong> POUGHILL: Copy, Survey Two. We'll hold the channel.</p>
+
+  <p><strong>13:54</strong> SURVEY TWO: Copy. Going down to the field.</p>
+
+  <p><strong>14:20</strong> POUGHILL: Survey Two, this is Poughill. Do you copy?</p>
+
+  <p><strong>14:20</strong> POUGHILL: Survey Two, this is Poughill. Do you copy?</p>
+
+  <p><strong>14:21</strong> POUGHILL: Survey Two, this is Poughill. Do you copy?</p>
+
+  <p><em>[static]</em></p>
+
+  <p><strong>14:22</strong> POUGHILL: Survey Two, this is Poughill. Do you copy?</p>
+
+  <p><em>[static]</em></p>
+
+  <p><strong>14:25</strong> POUGHILL: Survey Two, this is Poughill. Do you copy?</p>
+
+  <p><em>[static]</em></p>
+
+  <p><strong>14:40</strong> POUGHILL: All stations, this is Poughill. Survey Two is overdue. All stations, this is Poughill. Survey Two is overdue.</p>
 </div>
 
-<!-- ============================================================ -->
-<!-- SCENE 21                                                      -->
-<!-- ============================================================ -->
+<p>The survey team did not return. The laptop and the drives had been transmitted to Poughill before they went into the field, and the files in this volume are those files.</p>
 
-<h2 class="dateline">Tuesday 24 March — 04:12</h2>
-<p class="source">iPhone voice note · Luke Smith · duration 11 seconds</p>
+<p>The bodies of the survey team have not been found. The Smith family have not been found. The field at the back of Howard Farm Cottages has not been searched.</p>
 
-<div class="transcript">
-  <p class="stage">The recording is very quiet. Luke Smith is whispering. There is the sound of a door being eased open, and then of nothing at all.</p>
-
-  <p><span class="spk">LUKE:</span> “Siobhan. Siobhan, wake up. They're in the garden.”</p>
-
-  <p class="stage">The recording ends.</p>
-</div>
+<p>The Starlink dish is still on the gable end. The settlement's technicians rigged it to a battery. It still acquires a satellite signal. There is no one at the other end to answer.</p>
 
 <!-- ============================================================ -->
 <!-- COMPILER'S NOTE — WHAT THE MATERIAL SHOWS                     -->
@@ -1108,25 +993,25 @@ Jamie Sier, 44. Openreach colleague and friend of Luke. Lives on the western edg
 <div class="compiler">
   <h3>Compiler's Note — What the Recovered Material Shows</h3>
 
-  <p>The Smith family did not leave Howard Farm Cottages on 14 March. The house was occupied for at least eleven further days, based on the timestamp of the last journal entry recovered from the laptop.</p>
+  <p>The Smith family did not leave Howard Farm Cottages on 13 March. The house was occupied for at least eleven further days, based on the timestamp of the last journal entry recovered from the laptop.</p>
 
-  <p>The Starlink terminal logged outbound packets until 21:47 on 23 March. The last packet was the image of the field. The terminal continued to receive data until the following afternoon. It then went silent. The recovery team found it still drawing 34 watts from a battery bank at 41% and falling, still pointed at the clear sky, still connected — to a satellite, and to nothing else.</p>
+  <p>The Starlink terminal logged outbound packets until 21:47 on 23 March. The last packet was an image of the field. The terminal continued to receive data until the following afternoon. It then went silent. The survey team found it still mounted on the gable end, still pointed at the clear sky, still connected — to a satellite, and to nothing else.</p>
 
-  <p>The laptop was found on the kitchen table, open, screen locked, battery at 11%. Sixteen journal files. The last entry was Luke Smith's, written at 20:58 on 23 March.</p>
+  <p>The laptop was found on the kitchen table, open, screen locked, battery flat. Sixteen journal files. The last entry was Luke Smith's, written at 20:58 on 23 March.</p>
 
   <p>Luke Smith's iPhone was found in the plant room, plugged into a charging cable. The voice note at 04:12 on 24 March was the most recent file on the device.</p>
 
   <p>The front door of the house was unlocked. There was no sign of forced entry. There were no signs of violence anywhere in the house. The kitchen was tidy. Washing-up had been done and left on the rack. There was a pot of something on the cold hob, and a note on the fridge in a child's handwriting that said: <strong>WE ARE IN THE GARDEN.</strong></p>
 
-  <p>The recovery team photographed the note. It is a single sheet of lined paper, held to the fridge door with a magnet in the shape of a tractor. The handwriting is careful and large. The words are in blue felt-tip. The lettering is the lettering of an eight-year-old. Below the words, in the same hand, there is a drawing of what appears to be a dog.</p>
+  <p>The survey team photographed the note. It is a single sheet of lined paper, held to the fridge door with a magnet in the shape of a tractor. The handwriting is careful and large. The words are in blue felt-tip. The lettering is the lettering of an eight-year-old. Below the words, in the same hand, there is a drawing of what appears to be a dog.</p>
 
   <p>The back door was open onto the garden. The garden had been harvested — properly harvested, not stripped. The trampoline was intact. The fence was intact. The gate was bolted from the inside.</p>
 
   <p>A pelican case was recovered from beneath the trampoline at a depth of approximately forty centimetres, containing two hard drives, a spare battery, and silica gel. The drives were encrypted. The password was recovered from a note in Siobhan Smith's handwriting, tucked into the inside cover of a copy of <em>Where There Is No Doctor</em> on the kitchen shelf.</p>
 
-  <p>The Openreach van, LV71 KXR, was not on the drive when the recovery team arrived. It was found three days later in the Morrisons car park, Stucley Road, Bude. There was a body inside it, in the driver's seat, adult male, not identified. The dashcam had been removed. The van's battery was at 9% and the inverter was still running.</p>
+  <p>The Openreach van, LV71 KXR, was not on the drive when the survey team arrived. It was found three days after the first broadcast in the Morrisons car park, Stucley Road, Bude. There was a body inside it, in the driver's seat, adult male, not identified. The dashcam had been removed. The van's battery was at 9% and the inverter was still running.</p>
 
-  <p>Fiona Trewin was not among the residents present at the house on 24 March, and has not been found. Neither has anyone else from Howard Farm Cottages — not John or Marilyn Smith, not Amanda or Josh Allen or Teddy or Bri, not Jamie Sier or Alice or Toby.</p>
+  <p>Fiona Trewin was not among the residents present at the house on 13 March, and has not been found. Neither has anyone else from Howard Farm Cottages — not John or Marilyn Smith, not Amanda or Josh Allen or Teddy or Bri, not Jamie Sier or Alice or Toby.</p>
 
   <p>Fourteen people. One dog. One house. One garden.</p>
 
@@ -1170,6 +1055,10 @@ Jamie Sier, 44. Openreach colleague and friend of Luke. Lives on the western edg
     <li><strong>The second drive.</strong> It was buried and recovered. Whoever recovered it had the password. That means Siobhan's book survived — which means someone read it. Decide who.</li>
 
     <li><strong>The note on the fridge.</strong> Somebody wrote it and somebody photographed it. In Chapter Two, ask who was still in the house when it was written — and whether the dog was ever found.</li>
+
+    <li><strong>The survey team.</strong> They went down to the field and did not come back. Their radio log is the last twenty minutes of this chapter. In Chapter Two, recover their equipment — or their recordings.</li>
+
+    <li><strong>The weapons question.</strong> The government is gone. The next chapter should address what the farm does about defence — crowbars, farm tools, the tools in the Openreach van, the locks on the doors — without turning into a shoot-out.</li>
   </ol>
 </div>
 
